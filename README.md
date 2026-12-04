@@ -58,5 +58,5 @@
 ## SHA-256 Checksums
 
 ```text
-b1fedd771ef49f0850a2e2e2e4d6b1c44d126ca31c55f5e0f897366b1087a7ed  releases/AgentDo-Setup-latest.exe
+a586af29eb001bbde1410b862b0d7aea8781df56818c3f01e321e15a3aa0ff9b  releases/AgentDo-Setup-latest.exe
 ```
