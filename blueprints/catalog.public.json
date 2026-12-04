@@ -1,0 +1,1432 @@
+{
+  "version": "2.1.0",
+  "brand": {
+    "name": "AgentDo",
+    "mascot_zh": "水豚噜噜",
+    "mascot_en": "CapyLulu",
+    "mascot_ru": "Капибара Лулу",
+    "portal_domain": "ad9.ai",
+    "gateway_domain": "ad9.io"
+  },
+  "key_id": "ad9-root-2026-v1",
+  "manifest_sha256": "bc55afe33e616cc1ba5b4a5c7eaf44bc450f2a431dde7bc21e4b03775f4545f1",
+  "apps": [
+    {
+      "id": "claude-code",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "core_harness",
+      "featured": true,
+      "title": {
+        "zh": "Claude Code（终端智能编程主力）",
+        "en": "Claude Code CLI",
+        "ru": "Claude Code (CLI-агент разработки)"
+      },
+      "summary": {
+        "zh": "自动备妥便携 Node 与 MinGit，注入防缓存击穿、60% 黄金自动瘦身与 1 小时缓存保活参数，免海外登录直连本地网关。",
+        "en": "Installs Claude Code with portable Node/MinGit, disables billing-header cache busts, tunes 60% auto-compact + 1h prompt caching, and binds the local AgentDo gateway.",
+        "ru": "Устанавливает Claude Code с портативными Node/MinGit, отключает сброс кэша заголовком биллинга, включает 1-часовой кэш и 60% автосжатие контекста."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic"
+      ],
+      "upstream_path_mode": "anthropic_base",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 420,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Strips conflicting ANTHROPIC_API_KEY, sets CLAUDE_CODE_ATTRIBUTION_HEADER=0 and ENABLE_PROMPT_CACHING_1H=1.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "git_bash_env_var": "CLAUDE_CODE_GIT_BASH_PATH",
+        "notes": "Must omit trailing /v1 on ANTHROPIC_BASE_URL; sets hasCompletedOnboarding=true in ~/.claude.json to skip OAuth loop."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 7
+    },
+    {
+      "id": "codex-cli",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "core_harness",
+      "featured": true,
+      "title": {
+        "zh": "OpenAI Codex CLI（高速推理终端）",
+        "en": "OpenAI Codex CLI",
+        "ru": "OpenAI Codex CLI"
+      },
+      "summary": {
+        "zh": "强制顶层 file 凭据模式防止 Windows 凭据管理器劫持，TOML 单引号无 BOM 写入，预配 cmd /c npx 与 45 秒 MCP 启动超时。",
+        "en": "Installs Codex CLI with top-level cli_auth_credentials_store='file', literal TOML Windows paths, cmd /c npx MCP wrapper with 45s startup timeout, and Responses API binding.",
+        "ru": "Устанавливает Codex CLI с хранением учетных данных в файле, безопасными путями TOML без BOM, оберткой cmd /c npx (таймаут 45с) и подключением Responses API."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "openai_responses"
+      ],
+      "upstream_path_mode": "openai_no_v1",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 380,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Top-level cli_auth_credentials_store=file prevents stale OAuth keyring hijacking; uses openai_no_v1 Responses route.",
+        "computed_static_tokens": 280
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "notes": "Uses single-quoted TOML literal strings for Windows paths and omits /v1 on openai_no_v1 endpoints."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 7
+    },
+    {
+      "id": "claude-desktop",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "official_desktop",
+      "featured": true,
+      "title": {
+        "zh": "Claude Desktop 官方桌面版（免海外账号 3P 模式）",
+        "en": "Claude Desktop (3P Gateway Mode)",
+        "ru": "Claude Desktop (режим шлюза 3P без зарубежного аккаунта)"
+      },
+      "summary": {
+        "zh": "自动穿透微软商店 MSIX 虚拟化路径，开启官方 Third-Party Inference (3P) 网关模式，并自动包裹 Windows cmd /c npx MCP。",
+        "en": "Auto-detects standard and Microsoft Store MSIX sandbox paths, enables official 3P third-party gateway mode, and configures Windows cmd /c npx MCP launchers.",
+        "ru": "Автоматически определяет стандартные и MSIX-пути Microsoft Store, включает официальный режим 3P-шлюза и настраивает MCP через cmd /c npx."
+      },
+      "supported_os": [
+        "windows",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic"
+      ],
+      "upstream_path_mode": "anthropic_base",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 240,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "MSIX-aware path detection prevents editing decoy AppData configs.",
+        "computed_static_tokens": 280
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "msix_aware": true,
+        "msix_package_glob": "%LOCALAPPDATA%/Packages/Claude_*/LocalCache/Roaming",
+        "winget_id": "Anthropic.Claude",
+        "tray_restart_required": true,
+        "process_names": [
+          "Claude"
+        ],
+        "notes": "Requires exiting tray process before rewriting Claude-3p JSON files; omits /v1 in inferenceGatewayBaseUrl."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 6
+    },
+    {
+      "id": "codex-desktop",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "official_desktop",
+      "featured": true,
+      "title": {
+        "zh": "Codex Desktop 官方桌面版（免登直连）",
+        "en": "Codex Desktop (Login-Free)",
+        "ru": "Codex Desktop (без зарубежного входа)"
+      },
+      "summary": {
+        "zh": "锁定微软商店精确 ID 9PLM9XGG6VKS 防装错软件，写死顶层 file 凭据库并剥离冲突 OAuth，提示温和重启托盘生效。",
+        "en": "Locks exact Microsoft Store ID 9PLM9XGG6VKS to avoid imposter packages, enforces file credential store with literal TOML paths, and strips conflicting OAuth tokens.",
+        "ru": "Фиксирует точный ID Microsoft Store 9PLM9XGG6VKS, задает файловое хранилище учетных данных в TOML и очищает конфликтующие OAuth-токены."
+      },
+      "supported_os": [
+        "windows",
+        "macos"
+      ],
+      "protocols": [
+        "openai_responses"
+      ],
+      "upstream_path_mode": "openai_no_v1",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 300,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Enforces Store ID 9PLM9XGG6VKS and gentle tray restart for config reload.",
+        "computed_static_tokens": 280
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "msstore_id": "9PLM9XGG6VKS",
+        "tray_restart_required": true,
+        "process_names": [
+          "Codex"
+        ],
+        "notes": "Closing the Codex window keeps the tray daemon alive; must quit tray process before applying config.toml/auth.json."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 6
+    },
+    {
+      "id": "t3-code",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "orchestrator",
+      "featured": true,
+      "title": {
+        "zh": "T3 Code 多代理控制塔",
+        "en": "T3 Code Orchestrator",
+        "ru": "T3 Code (оркестратор ИИ-агентов)"
+      },
+      "summary": {
+        "zh": "复合栈一键连装底层 CLI，将 claude.cmd / codex.cmd 绝对路径锁死在 binaryPath 中，彻底消灭 Windows GUI 找不到 PATH 的空白死局。",
+        "en": "Composite-stack setup locking claude.cmd and codex.cmd absolute binaryPath shims for Windows GUI discovery and safe Git worktree orchestration.",
+        "ru": "Комплексная установка с фиксацией абсолютных путей binaryPath к claude.cmd/codex.cmd в Windows и безопасной изоляцией Git Worktree."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_responses"
+      ],
+      "upstream_path_mode": "mixed",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 320,
+        "junction_safe_cleanup": true,
+        "max_recommended_parallel_lanes": 3,
+        "last_audited": "2026-12-04",
+        "notes": "Pins shim binaryPath and limits default parallel lanes to 3 to protect 5-minute cache TTL.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [
+        "claude-code",
+        "codex-cli"
+      ],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "notes": "Windows GUI processes miss freshly updated user PATH; locking binaryPath to AD9 shims fixes Not Found errors."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 6
+    },
+    {
+      "id": "orca",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "orchestrator",
+      "featured": true,
+      "title": {
+        "zh": "Orca ADE 分屏编排工作室",
+        "en": "Orca ADE",
+        "ru": "Orca ADE (многоагентная среда)"
+      },
+      "summary": {
+        "zh": "自动串联便携 MinGit、Claude Code 与 Codex CLI，锁定终端分屏二进制路径与 3 工位并行上限。",
+        "en": "Pairs portable MinGit with Claude Code and Codex CLI, pins Windows binary shims, and caps concurrent worktrees to stay within human review bandwidth.",
+        "ru": "Настраивает портативный MinGit, Claude Code и Codex CLI, фиксирует пути к бинарникам и ограничивает число параллельных веток Worktree до 3."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_responses"
+      ],
+      "upstream_path_mode": "mixed",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 310,
+        "junction_safe_cleanup": true,
+        "max_recommended_parallel_lanes": 3,
+        "last_audited": "2026-12-04",
+        "notes": "Configures junction-safe worktree lifecycle and pins Windows shim paths.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [
+        "claude-code",
+        "codex-cli"
+      ],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "notes": "Uses git rev-parse --git-common-dir in worktree scripts so empty ORCA_ROOT_PATH on Windows never breaks setup."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 6
+    },
+    {
+      "id": "paseo",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "orchestrator",
+      "featured": false,
+      "title": {
+        "zh": "Paseo 轻量多源工作台",
+        "en": "Paseo",
+        "ru": "Paseo (легкий оркестратор)"
+      },
+      "summary": {
+        "zh": "一键配置轻量多代理工作台，预置跨平台 Worktree 自动初始化与双协议混合路由入口。",
+        "en": "Configures Paseo lightweight multi-agent workspace with cross-platform worktree initialization and mixed Anthropic/OpenAI local gateway routing.",
+        "ru": "Настраивает легкое мультиагентное пространство Paseo с кроссплатформенной инициализацией Worktree и двойной маршрутизацией Anthropic/OpenAI."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_responses"
+      ],
+      "upstream_path_mode": "mixed",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 260,
+        "junction_safe_cleanup": true,
+        "max_recommended_parallel_lanes": 3,
+        "last_audited": "2026-12-04",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "notes": "Pins shim binary paths and delegates worktree bootstrapping to node scripts/setup-worktree.mjs."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 6
+    },
+    {
+      "id": "cc-switch",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "router_switcher",
+      "featured": true,
+      "title": {
+        "zh": "CC Switch（配置切换器 · 兼容导入与死端口自愈）",
+        "en": "CC Switch",
+        "ru": "CC Switch (переключатель конфигураций)"
+      },
+      "summary": {
+        "zh": "支持只读快照无损导入 cc-switch.db 存量配置，自动修复崩溃遗留的 15721 死代理端口，并保护手写 MCP 不被覆盖。",
+        "en": "Supports read-only snapshot import from cc-switch.db, auto-heals orphaned 127.0.0.1:15721 takeover ports, and preserves manual Codex/Claude MCP blocks.",
+        "ru": "Поддерживает безопасный импорт из cc-switch.db, восстанавливает зависшие порты 15721 и защищает ручные блоки MCP от перезаписи."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_responses"
+      ],
+      "upstream_path_mode": "mixed",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 180,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Always copies cc-switch.db to temp cache before read-only inspection to avoid SQLite WAL lock contention.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "supports_import": true,
+        "dead_proxy_ports": [
+          15721
+        ],
+        "notes": "Detects orphaned 127.0.0.1:15721 proxies left after crash/uninstall and restores clean config."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 4
+    },
+    {
+      "id": "magpie",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "router_switcher",
+      "featured": true,
+      "title": {
+        "zh": "Magpie 本地聚合网关（支持级联共存与防环路保护）",
+        "en": "Magpie Gateway",
+        "ru": "Magpie Gateway (локальный маршрутизатор)"
+      },
+      "summary": {
+        "zh": "支持导入 providers.json 并与 AgentDo 本地网关安全级联共存，自动注入 127.0.0.1 代理绕过与 X-AD9-Hop 防死循环头。",
+        "en": "Imports Magpie providers.json and supports safe upstream cascading with AgentDo gateway, explicit 127.0.0.1 bypass, anti-loop header, and dead port 3425 healing.",
+        "ru": "Импортирует providers.json и поддерживает каскадирование со шлюзом AgentDo, обход прокси 127.0.0.1, защиту от петель X-AD9-Hop и очистку порта 3425."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_responses"
+      ],
+      "upstream_path_mode": "mixed",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 190,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Prevents proxy loops with X-AD9-Hop and blocks silent cross-model swaps during failover.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "supports_import": true,
+        "dead_proxy_ports": [
+          3425
+        ],
+        "notes": "Explicitly adds 127.0.0.1 (not wildcard 127.*) to Windows proxy bypass to prevent Codex drift errors."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 4
+    },
+    {
+      "id": "opencode",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "regional_ide",
+      "featured": true,
+      "title": {
+        "zh": "OpenCode TUI（Plan/Build 双核省流终端）",
+        "en": "OpenCode TUI",
+        "ru": "OpenCode TUI (терминальная IDE)"
+      },
+      "summary": {
+        "zh": "自动绑定 OPENCODE_GIT_BASH_PATH 与原生 LSP 诊断，内置 Plan 只读架构师 + Build 高速施工 + small_model 杂务三模型协同，并精确补齐 /v1 路径。",
+        "en": "Configures OPENCODE_GIT_BASH_PATH, native LSP diagnostics, Plan/Build/small_model three-tier routing, and explicit /v1 baseURL endpoints.",
+        "ru": "Настраивает OPENCODE_GIT_BASH_PATH, встроенную LSP-диагностику, трехуровневую маршрутизацию Plan/Build/small_model и явные пути /v1."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_chat"
+      ],
+      "upstream_path_mode": "explicit_v1",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 460,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Uses singular top-level agent key and explicit /v1 baseURL required by @ai-sdk/openai-compatible.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "winget_id": "Anomaly.OpenCode",
+        "git_bash_env_var": "OPENCODE_GIT_BASH_PATH",
+        "notes": "Anchors XDG_CONFIG_HOME and OPENCODE_GIT_BASH_PATH to avoid PowerShell/Git Bash path drift."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 6
+    },
+    {
+      "id": "trae",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "regional_ide",
+      "featured": true,
+      "title": {
+        "zh": "TRAE IDE（免费补全底座 + 满血模型双通道）",
+        "en": "TRAE IDE",
+        "ru": "TRAE IDE"
+      },
+      "summary": {
+        "zh": "保留 TRAE 原生免费 Tab 补全，精准配置国内版/国际版双路径与 Full URL=OFF 规则，避免手改 settings.json 无效与 Auto 劫持。",
+        "en": "Keeps TRAE built-in free autocomplete while wiring custom Anthropic/OpenAI Agent models with Full URL=OFF and Trae/Trae CN dual-path awareness.",
+        "ru": "Сохраняет бесплатное автодополнение TRAE и подключает внешние модели Anthropic/OpenAI с учетом режимов Trae и Trae CN и флага Full URL=OFF."
+      },
+      "supported_os": [
+        "windows",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_chat"
+      ],
+      "upstream_path_mode": "mixed",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 260,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Handles both %APPDATA%/Trae and %APPDATA%/Trae CN directories and disables Auto route hijacking for custom models.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "winget_id": "ByteDance.Trae",
+        "notes": "TRAE CN ignores trae.customModels in settings.json; writes managed custom provider profile and keeps Full URL=false."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 4
+    },
+    {
+      "id": "workbuddy",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "regional_ide",
+      "featured": false,
+      "title": {
+        "zh": "WorkBuddy（腾讯智能工作台 · 兼容双目录与工具调用开关）",
+        "en": "WorkBuddy",
+        "ru": "WorkBuddy (рабочая среда агентов)"
+      },
+      "summary": {
+        "zh": "兼容 .workbuddy-ai 与 .workbuddy 双目录，显式写入 supportsToolCall: true 与完整 /v1/chat/completions 地址，防止 Agent 只聊不干活。",
+        "en": "Handles dual .workbuddy-ai / .workbuddy paths, explicitly enables supportsToolCall: true and full /v1/chat/completions URL, and pins COMSPEC to powershell.exe.",
+        "ru": "Учитывает оба каталога .workbuddy-ai и .workbuddy, включает supportsToolCall: true, задает полный URL /v1/chat/completions и фиксирует powershell.exe."
+      },
+      "supported_os": [
+        "windows",
+        "macos"
+      ],
+      "protocols": [
+        "openai_chat",
+        "anthropic"
+      ],
+      "upstream_path_mode": "chat_completions_full",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 280,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Explicitly sets supportsToolCall=true, maxInputTokens, and maxOutputTokens so multi-step tool execution works reliably.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "tray_restart_required": true,
+        "process_names": [
+          "WorkBuddy"
+        ],
+        "notes": "models.json is not hot-reloaded; must quit tray process before applying changes."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 4
+    },
+    {
+      "id": "zed",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "regional_ide",
+      "featured": true,
+      "title": {
+        "zh": "Zed 编辑器（Windows 极速 Rust IDE · 双轨工具能力对齐）",
+        "en": "Zed Editor",
+        "ru": "Zed Editor (быстрая IDE на Rust)"
+      },
+      "summary": {
+        "zh": "精准规避 Zed 驼峰环境变量拆词暗坑（统一用蛇形 ad9_gateway 对应 AD9_GATEWAY_API_KEY），并同时补齐 Anthropic 的 supports_tools 与 OpenAI 兼容的 capabilities.tools。",
+        "en": "Avoids Zed's CamelCase env-var splitting trap via snake_case ad9_gateway (AD9_GATEWAY_API_KEY) and wires both Anthropic supports_tools and OpenAI-compatible capabilities.tools.",
+        "ru": "Устраняет ловушку разбиения имен переменных окружения (ad9_gateway -> AD9_GATEWAY_API_KEY) и включает supports_tools для Anthropic и capabilities.tools для OpenAI."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_chat"
+      ],
+      "upstream_path_mode": "mixed",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 340,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Sets both language_models.anthropic supports_tools=true and language_models.openai_compatible capabilities.tools=true.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "winget_id": "ZedIndustries.Zed",
+        "tray_restart_required": true,
+        "process_names": [
+          "Zed"
+        ],
+        "env_key_split_rule": "Zed converts provider IDs via CamelCase/kebab splitting to UPPER_SNAKE_CASE + _API_KEY; use ad9_gateway -> AD9_GATEWAY_API_KEY.",
+        "notes": "Zed ignores plaintext api_key inside settings.json; credentials must be injected via environment variables or OS Credential Manager and Zed must be fully restarted."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 4
+    },
+    {
+      "id": "vscode-claude",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "regional_ide",
+      "featured": true,
+      "title": {
+        "zh": "VS Code + Claude 官方扩展（免弹窗直连）",
+        "en": "VS Code + Claude Extension",
+        "ru": "VS Code + расширение Claude"
+      },
+      "summary": {
+        "zh": "静默安装 anthropic.claude-code 扩展，按对象数组格式写入 claudeCode.environmentVariables 并关闭强制登录弹窗，防止桌面快捷方式读不到环境变量。",
+        "en": "Installs anthropic.claude-code extension, disables login prompt, and injects object-array claudeCode.environmentVariables so taskbar launches inherit cache and gateway settings.",
+        "ru": "Устанавливает расширение anthropic.claude-code, отключает окно входа и прописывает массив claudeCode.environmentVariables для надежного запуска из меню Windows."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic"
+      ],
+      "upstream_path_mode": "anthropic_base",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 300,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Uses object-array schema for claudeCode.environmentVariables and omits /v1 on ANTHROPIC_BASE_URL.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "notes": "Windows Start Menu VS Code does not inherit shell profile exports; explicit claudeCode.environmentVariables array is mandatory."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 4
+    },
+    {
+      "id": "cline",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "regional_ide",
+      "featured": true,
+      "title": {
+        "zh": "Cline（VS Code 自主编码代理 · Plan/Act 双拼省流）",
+        "en": "Cline",
+        "ru": "Cline (автономный агент для VS Code)"
+      },
+      "summary": {
+        "zh": "精准定位 globalStorage 隐藏 MCP 文件并包裹 Windows cmd /c npx，开启 Plan 旗舰 + Act 性价比双模型分流，保活 Prompt Caching。",
+        "en": "Targets Cline's real globalStorage MCP path with cmd /c npx wrapping, enables Plan/Act split models, and preserves Anthropic cache_control headers via local gateway.",
+        "ru": "Настраивает скрытый файл MCP в globalStorage с оберткой cmd /c npx, включает раздельные модели Plan/Act и сохраняет кэш промптов через локальный шлюз."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_chat"
+      ],
+      "upstream_path_mode": "mixed",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 350,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Writes cline_mcp_settings.json in globalStorage instead of VS Code settings.json.",
+        "computed_static_tokens": 280
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "notes": "Cline ignores mcpServers inside VS Code settings.json; MCP must live in %APPDATA%/Code/User/globalStorage/saoudrizwan.claude-dev/settings/cline_mcp_settings.json."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 6
+    },
+    {
+      "id": "kilo-code",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "regional_ide",
+      "featured": false,
+      "title": {
+        "zh": "Kilo Code（声明式多角色编程扩展）",
+        "en": "Kilo Code",
+        "ru": "Kilo Code (декларативный агент для IDE)"
+      },
+      "summary": {
+        "zh": "关闭高危 CLI 默认自动批准，写入声明式 ~/.config/kilo/kilo.jsonc 与 Architect/Code 分层模型及 Windows cmd /c npx MCP。",
+        "en": "Disables dangerous CLI auto-approve defaults, configures declarative ~/.config/kilo/kilo.jsonc with Architect/Code model tiering and Windows cmd /c npx MCP.",
+        "ru": "Отключает небезопасное автоодобрение CLI, настраивает декларативный ~/.config/kilo/kilo.jsonc с разделением Architect/Code и MCP через cmd /c npx."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_chat"
+      ],
+      "upstream_path_mode": "mixed",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 320,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Explicitly sets defaultToolAutoApprove=false to eliminate unattended destructive command execution.",
+        "computed_static_tokens": 280
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "notes": "After updating kilo.jsonc MCP or rules, execute Developer: Reload Window to flush cached rules."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 5
+    },
+    {
+      "id": "codewhale",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "prosumer_agent",
+      "featured": false,
+      "title": {
+        "zh": "CodeWhale（DeepSeek-TUI 轻量长文本与编程终端）",
+        "en": "CodeWhale (DeepSeek-TUI)",
+        "ru": "CodeWhale (терминал DeepSeek-TUI)"
+      },
+      "summary": {
+        "zh": "原生 Rust 单文件极速终端，默认低思考档位省流（支持 Shift+Tab 实时切档），以单引号 TOML 字面量配置工作区快照与 MCP。",
+        "en": "Installs native Rust CodeWhale TUI with economical reasoning_effort='low', literal Windows TOML paths, rollback memory support, and cmd /c npx MCP.",
+        "ru": "Устанавливает нативный Rust-клиент CodeWhale с экономным reasoning_effort='low', безопасными путями TOML и поддержкой MCP через cmd /c npx."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "openai_chat",
+        "anthropic"
+      ],
+      "upstream_path_mode": "explicit_v1",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 240,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Sets reasoning_effort=low by default to preserve daily budget; Shift+Tab toggles high/max on demand.",
+        "computed_static_tokens": 280
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "winget_id": "HunterBown.CodeWhale",
+        "notes": "Uses forward slashes or TOML single-quoted strings in ~/.codewhale/config.toml and cmd /c npx in mcp.json."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 6
+    },
+    {
+      "id": "sillytavern",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "prosumer_agent",
+      "featured": true,
+      "title": {
+        "zh": "SillyTavern 酒馆（无黑框托盘托管 · 缓存省流 10 倍）",
+        "en": "SillyTavern",
+        "ru": "SillyTavern (творческая студия и ролевые сценарии)"
+      },
+      "summary": {
+        "zh": "安装至非 OneDrive 沙箱目录防权限坏档，无损修改 config.yaml 开启 enableSystemPromptCache: true 与 cachingAtDepth: 2，精准拼接 /v1 端点消灭 404。",
+        "en": "Installs SillyTavern outside OneDrive/Program Files, patches config.yaml with enableSystemPromptCache: true and cachingAtDepth: 2, and sets exact /v1 reverse proxy path.",
+        "ru": "Устанавливает SillyTavern вне OneDrive, включает enableSystemPromptCache: true и cachingAtDepth: 2 в config.yaml и задает точный путь /v1 для исключения 404."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_chat"
+      ],
+      "upstream_path_mode": "sillytavern_api_v1",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 450,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Enables Claude prompt caching (enableSystemPromptCache=true, cachingAtDepth=2) and sets /v1 path suffix.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "notes": "Never install under Program Files or OneDrive; SillyTavern appends /messages directly so reverse_proxy must end with /v1."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 7
+    },
+    {
+      "id": "openclaw",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "prosumer_agent",
+      "featured": true,
+      "title": {
+        "zh": "OpenClaw 私人智能助理（7 重防烧钱心跳锁）",
+        "en": "OpenClaw Personal Agent",
+        "ru": "OpenClaw (персональный ИИ-ассистент)"
+      },
+      "summary": {
+        "zh": "出厂即锁死 isolatedSession + lightContext + 55 分钟心跳 + 夜间休眠窗（08:00–22:30）与只读沙箱，防止睡一觉烧光日配额。",
+        "en": "Installs OpenClaw with isolatedSession, lightContext, 55m heartbeat, 08:00-22:30 activeHours sleep guard, read-only sandbox, and local gateway routing.",
+        "ru": "Устанавливает OpenClaw с isolatedSession, lightContext, циклом 55m, ночной паузой (08:00–22:30), песочницей только для чтения и локальным шлюзом."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_chat"
+      ],
+      "upstream_path_mode": "mixed",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 480,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Prevents overnight 100K cold-cache heartbeat burn via isolatedSession=true, lightContext=true, every=55m, and activeHours.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "notes": "Prefer Feishu WebSocket mode in China (zero public IP needed) and numeric-ID Telegram allowFrom allowlists."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 5
+    },
+    {
+      "id": "hermes-agent",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "prosumer_agent",
+      "featured": false,
+      "title": {
+        "zh": "Hermes Agent（自进化技能助理 · WSL2 探测与有界记忆）",
+        "en": "Hermes Agent",
+        "ru": "Hermes Agent (самообучающийся агент)"
+      },
+      "summary": {
+        "zh": "自动探测 WSL2 规避 Windows POSIX termios 崩溃，通过 patch_yaml 配置有界记忆上限、40 步防死循环锁与智能高危审批。",
+        "en": "Probes WSL2 to avoid Windows POSIX termios/pty crashes, and configures bounded memory, smart model routing, 40-turn loop cap, and smart command approvals via config.yaml.",
+        "ru": "Проверяет наличие WSL2 для обхода ошибок POSIX termios, настраивает ограниченную память, умную маршрутизацию моделей, лимит в 40 шагов и подтверждение команд."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "openai_chat",
+        "anthropic"
+      ],
+      "upstream_path_mode": "explicit_v1",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 410,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Keeps credentials separated from config.yaml via AD9_GATEWAY_API_KEY env reference; requires WSL2 probe on Windows.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "requires_wsl2_probe": true,
+        "notes": "Native Windows lacks POSIX termios/pty required by Hermes web dashboard terminal; probe WSL2 Ubuntu first."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 6
+    },
+    {
+      "id": "cherry-studio",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "prosumer_agent",
+      "featured": true,
+      "title": {
+        "zh": "Cherry Studio（全能桌面工作台 · 零失败 RAG 与便携 MCP）",
+        "en": "Cherry Studio",
+        "ru": "Cherry Studio (универсальный ИИ-клиент и RAG)"
+      },
+      "summary": {
+        "zh": "静默投放已校验的 uv.exe/uvx.exe/bun.exe 至 ~/.cherrystudio/bin 消灭国内 MCP 红灯，并预配 BAAI/bge-m3 嵌入、重排与直连代理绕过。",
+        "en": "Syncs verified uv.exe/uvx.exe/bun.exe into ~/.cherrystudio/bin via sync_portable_bin, configures China mirror env vars, and binds local gateway chat, embeddings, and rerank.",
+        "ru": "Копирует проверенные uv.exe/uvx.exe/bun.exe в ~/.cherrystudio/bin через sync_portable_bin и подключает чат, эмбеддинги BAAI/bge-m3 и реранкер через локальный шлюз."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "protocols": [
+        "anthropic",
+        "openai_chat",
+        "openai_embeddings",
+        "rerank"
+      ],
+      "upstream_path_mode": "explicit_v1",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 300,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Uses sync_portable_bin to populate ~/.cherrystudio/bin and adds local/rerank bypass hosts to prevent 400 errors.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "tray_restart_required": true,
+        "process_names": [
+          "Cherry Studio"
+        ],
+        "notes": "Restart Cherry Studio completely after syncing ~/.cherrystudio/bin or registering BAAI/bge-m3 embedding models."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 7
+    },
+    {
+      "id": "stranslate",
+      "kind": "app",
+      "version": "2.1.0",
+      "category": "prosumer_agent",
+      "featured": true,
+      "title": {
+        "zh": "STranslate + 沉浸式翻译套件（划词不冲剪贴板 · 防 429）",
+        "en": "STranslate + Immersive Translate Kit",
+        "ru": "STranslate + Immersive Translate (перевод без 429)"
+      },
+      "summary": {
+        "zh": "开启 Windows UI Automation 划词取词不覆盖剪贴板、PDF 断行自动合并与本地离线 OCR 零视觉费，精准接入完整 /v1/chat/completions 地址。",
+        "en": "Enables Windows UI Automation word selection (clipboard-safe), PDF line-break merging, offline PaddleOCR, retry backoff, and full /v1/chat/completions binding.",
+        "ru": "Включает захват текста через Windows UI Automation без затирания буфера обмена, склейку переносов PDF, офлайн-OCR и точный маршрут /v1/chat/completions."
+      },
+      "supported_os": [
+        "windows"
+      ],
+      "protocols": [
+        "openai_chat"
+      ],
+      "upstream_path_mode": "chat_completions_full",
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 220,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Enables UI Automation selection, low temperature 0.2, streaming, and full /v1/chat/completions endpoint.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "windows_quirks": {
+        "notes": "UI Automation avoids Ctrl+C clipboard clobbering; uses local PaddleOCR before LLM translation for zero vision-token cost."
+      },
+      "phases": [
+        "bind_api_credentials",
+        "install_and_env"
+      ],
+      "action_count": 4
+    }
+  ],
+  "presets": [
+    {
+      "id": "bp-ultracode-effort-pro",
+      "kind": "preset",
+      "version": "2.1.0",
+      "category": "coding_tuning",
+      "featured": true,
+      "title": {
+        "zh": "Ultracode 黄金省流与完工响铃包",
+        "en": "Ultracode Effort & Anti-Rot Pro Pack",
+        "ru": "Ultracode Pro: баланс мышления, кэш 1ч и звуковые уведомления"
+      },
+      "summary": {
+        "zh": "一键开启 60% 黄金自动瘦身、1 小时前缀缓存保活、关闭击穿缓存的计费头，并挂载 Win11 原生气泡 + tada.wav 完工响铃脚本。",
+        "en": "Configures adaptive effort, 60% auto-compact, 1h prompt caching, attribution header='0' to stop cache busting, and installs Win11 native Toast + tada.wav chime hooks.",
+        "ru": "Настраивает адаптивную глубину рассуждений, 60% автосжатие, 1-часовой кэш, отключает сброс кэша и добавляет нативные уведомления Win11 со звуком."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "target_apps": [
+        "claude-code",
+        "codex-cli",
+        "vscode-claude"
+      ],
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 420,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Zero-dependency WinRT Toast notify.ps1 using PowerShell KnownFolder AppID; prevents 5-8x billing-header cache busts.",
+        "computed_static_tokens": 60
+      },
+      "depends_on": [
+        "claude-code"
+      ],
+      "conflicts_with": [],
+      "action_count": 4
+    },
+    {
+      "id": "bp-anti-hallucination-web",
+      "kind": "preset",
+      "version": "2.1.0",
+      "category": "anti_hallucination",
+      "featured": true,
+      "title": {
+        "zh": "全栈防幻觉黄金套件（Context7 + 精简规则）",
+        "en": "Anti-Hallucination Web & Docs Kit",
+        "ru": "Анти-галлюцинации: Context7 MCP + компактные правила"
+      },
+      "summary": {
+        "zh": "一键接入实时最新文档 Context7 MCP（带 Windows cmd /c npx 与 45s 超时），并写入低于 80 行的高信噪比 CLAUDE.md 与 AGENTS.md。",
+        "en": "Installs live documentation Context7 MCP with Windows cmd /c npx and 45s startup timeout alongside lean (<80-line) high-signal CLAUDE.md and AGENTS.md rules.",
+        "ru": "Подключает Context7 MCP для актуальной документации (с оберткой cmd /c npx и таймаутом 45с) и добавляет лаконичные (<80 строк) CLAUDE.md и AGENTS.md."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "target_apps": [
+        "claude-code",
+        "codex-cli",
+        "opencode",
+        "cline",
+        "zed"
+      ],
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 950,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Lean CLAUDE.md (<80 lines) and AGENTS.md (<80 lines) keep static prompt overhead minimal while grounding API calls via Context7.",
+        "computed_static_tokens": 1052
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "action_count": 6
+    },
+    {
+      "id": "bp-multi-agent-worktree",
+      "kind": "preset",
+      "version": "2.1.0",
+      "category": "multi_agent",
+      "featured": true,
+      "title": {
+        "zh": "AI 小团队多工位并行套件（防端口冲突 + 三角色分工）",
+        "en": "Multi-Agent Worktree & Port-Slot Kit",
+        "ru": "Мультиагентный Worktree: изоляция портов 3100+ и роли команды"
+      },
+      "summary": {
+        "zh": "为 T3 Code / Orca / Paseo 注入零依赖 setup-worktree.mjs（SHA-256 独立端口段 3100+）、.worktreeinclude 自动拷配置、架构师/施工/质检三角色分工与安全防穿透清理规范。",
+        "en": "Installs cross-platform setup-worktree.mjs (deterministic 3100+ port-slot hashing), .worktreeinclude, T3/Orca/Paseo hooks, and Architect/Implementer/Reviewer role split.",
+        "ru": "Устанавливает setup-worktree.mjs (детерминированные порты 3100+), .worktreeinclude, конфиги для T3/Orca/Paseo и разделение ролей Архитектор/Исполнитель/Ревьюер."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "target_apps": [
+        "t3-code",
+        "orca",
+        "paseo",
+        "claude-code",
+        "codex-cli"
+      ],
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 850,
+        "junction_safe_cleanup": true,
+        "max_recommended_parallel_lanes": 3,
+        "last_audited": "2026-12-04",
+        "notes": "Eliminates EADDRINUSE port collisions across parallel worktrees and avoids NTFS junction recursive-delete hazards.",
+        "computed_static_tokens": 259
+      },
+      "depends_on": [
+        "claude-code",
+        "codex-cli"
+      ],
+      "conflicts_with": [],
+      "action_count": 10
+    },
+    {
+      "id": "bp-openclaw-safe-wallet",
+      "kind": "preset",
+      "version": "2.1.0",
+      "category": "personal_agent",
+      "featured": true,
+      "title": {
+        "zh": "OpenClaw 安心睡眠防爆账单锁",
+        "en": "OpenClaw Wallet-Safe Heartbeat Pack",
+        "ru": "OpenClaw: защита бюджета, ночной сон и безопасные каналы"
+      },
+      "summary": {
+        "zh": "锁定 isolatedSession + lightContext + 55 分钟心跳 + 08:00–22:30 活跃时段与夜间休眠，预置飞书免公网 WebSocket 及 Telegram 纯数字 allowFrom 白名单安全模板。",
+        "en": "Applies isolatedSession, lightContext, 55m heartbeat, 08:00-22:30 activeHours sleep window, cache-ttl pruning, Feishu WebSocket mode, and Telegram numeric allowFrom safety.",
+        "ru": "Включает isolatedSession, lightContext, интервал 55m, активные часы 08:00–22:30, очистку контекста, Feishu WebSocket и строгий числовой allowFrom для Telegram."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "target_apps": [
+        "openclaw"
+      ],
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 460,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Cuts heartbeat token usage from ~100K/tick to 2K-5K/tick and disables overnight polling.",
+        "computed_static_tokens": 145
+      },
+      "depends_on": [
+        "openclaw"
+      ],
+      "conflicts_with": [],
+      "action_count": 4
+    },
+    {
+      "id": "bp-cherry-zero-fail-rag",
+      "kind": "preset",
+      "version": "2.1.0",
+      "category": "rag_knowledge",
+      "featured": true,
+      "title": {
+        "zh": "Cherry Studio 零失败本地知识库套装",
+        "en": "Cherry Studio Zero-Fail RAG Pack",
+        "ru": "Cherry Studio: безотказная локальная база знаний RAG"
+      },
+      "summary": {
+        "zh": "一键配齐 BAAI/bge-m3 嵌入 + BAAI/bge-reranker-v2-m3 重排 + 500/100 黄金切片，静默同步 uv/bun 到 ~/.cherrystudio/bin 并绕过代理防 400 报错。",
+        "en": "Configures BAAI/bge-m3 embeddings, BAAI/bge-reranker-v2-m3 reranker, 500/100 chunking, strict citation grounding prompt, and syncs portable uv/bun into ~/.cherrystudio/bin.",
+        "ru": "Настраивает BAAI/bge-m3, BAAI/bge-reranker-v2-m3, разбиение 500/100, промпт строгих ссылок и копирует uv/bun в ~/.cherrystudio/bin."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "target_apps": [
+        "cherry-studio"
+      ],
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 340,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Eliminates the top 4 Cherry Studio RAG failures (missing embedding tag, chunk split loss, missing reranker, and rerank proxy 400).",
+        "computed_static_tokens": 189
+      },
+      "depends_on": [
+        "cherry-studio"
+      ],
+      "conflicts_with": [],
+      "action_count": 5
+    },
+    {
+      "id": "bp-st-pro-storyteller",
+      "kind": "preset",
+      "version": "2.1.0",
+      "category": "creative_writing",
+      "featured": true,
+      "title": {
+        "zh": "SillyTavern 文学长记忆与 10 倍省流包",
+        "en": "SillyTavern Pro Storyteller & Cache Pack",
+        "ru": "SillyTavern Pro: живой стиль, кэш и очистка <think>"
+      },
+      "summary": {
+        "zh": "开启 cachingAtDepth: 2 前缀缓存、自动剥离历史 <think> 的 Prompt 正则、反 AI 八股文学指南及低价副模型 Summarize 长记忆配置。",
+        "en": "Enables cachingAtDepth: 2 prompt caching, strips historical <think> blocks via prompt-only regex, installs anti-AI-slop literary guidelines, and wires an economical Summarize profile.",
+        "ru": "Включает кэширование cachingAtDepth: 2, удаляет старые блоки <think> через регулярные выражения, добавляет литературные правила и дешевый профиль Summarize."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "target_apps": [
+        "sillytavern"
+      ],
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 520,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Extends daily $5 chat capacity from ~15 turns to 200-800 turns via cachingAtDepth=2 and <think> stripping.",
+        "computed_static_tokens": 207
+      },
+      "depends_on": [
+        "sillytavern"
+      ],
+      "conflicts_with": [],
+      "action_count": 5
+    },
+    {
+      "id": "bp-bilingual-turbo",
+      "kind": "preset",
+      "version": "2.1.0",
+      "category": "translation",
+      "featured": true,
+      "title": {
+        "zh": "双语极速防 429 翻译套装（沉浸式翻译 + STranslate）",
+        "en": "Bilingual Turbo Anti-429 Translation Kit",
+        "ru": "Турбо-перевод без 429 (Immersive Translate + STranslate)"
+      },
+      "summary": {
+        "zh": "导出沉浸式翻译防 429 黄金配置（limit: 3 QPS、10 段 2600 字批处理、127.0.0.1 永不翻译白名单），并写入 STranslate 学术与文学双角色提示词卡片。",
+        "en": "Generates Immersive Translate anti-429 profile (limit: 3 QPS, 10-paragraph / 2600-char batching, 127.0.0.1 exclusion) plus STranslate academic and literary prompt cards.",
+        "ru": "Создает профиль Immersive Translate без ошибок 429 (limit: 3 QPS, пакеты по 10 абзацев / 2600 символов, исключение 127.0.0.1) и карточки промптов для STranslate."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "target_apps": [
+        "stranslate"
+      ],
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 380,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Prevents browser 429 stalls via QPS=3 + batching and prevents localhost/127.0.0.1 web UI corruption.",
+        "computed_static_tokens": 245
+      },
+      "depends_on": [
+        "stranslate"
+      ],
+      "conflicts_with": [],
+      "action_count": 4
+    },
+    {
+      "id": "bp-cursor-grokbuild-rescue",
+      "kind": "preset",
+      "version": "2.1.0",
+      "category": "migration",
+      "featured": true,
+      "title": {
+        "zh": "Cursor / Grok Build 一键无损搬家救援包",
+        "en": "Cursor / Grok Build Lossless Rescue Kit",
+        "ru": "Бесшовный перенос из Cursor / Grok Build"
+      },
+      "summary": {
+        "zh": "无损拆包 .cursorrules、.cursor/rules/*.mdc 与 .cursor/mcp.json，自动转换为 TRAE / Zed / Cline / Claude Code 格式并补齐 Windows cmd /c npx，原文件零破坏。",
+        "en": "Losslessly translates .cursorrules, .cursor/rules/*.mdc frontmatter, and .cursor/mcp.json to TRAE, Zed, Cline, and Claude Code with Windows cmd /c npx wrapping.",
+        "ru": "Без потерь переносит .cursorrules, .cursor/rules/*.mdc и .cursor/mcp.json в TRAE, Zed, Cline и Claude Code с автоматической оберткой cmd /c npx для Windows."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "target_apps": [
+        "trae",
+        "zed",
+        "cline",
+        "kilo-code",
+        "claude-code"
+      ],
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 410,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Non-destructive migration script leaves original .cursor directory untouched.",
+        "computed_static_tokens": 171
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "action_count": 5
+    },
+    {
+      "id": "bp-ru-cn-localized-mcp",
+      "kind": "preset",
+      "version": "2.1.0",
+      "category": "localized_mcp",
+      "featured": true,
+      "title": {
+        "zh": "中俄低延迟安全 MCP 连接器套装",
+        "en": "CN/RU Low-Latency Verified MCP Kit",
+        "ru": "Локализованный набор MCP для РФ и Китая"
+      },
+      "summary": {
+        "zh": "全量通过静态验毒的文档与网页抓取 MCP 组合，内置国内阿里/淘宝镜像源、俄区直连优化、Windows cmd /c npx 包装与本地回环 NO_PROXY。",
+        "en": "Verified low-latency documentation and web-fetch MCP connectors with CN mirror registries, RU direct-access tuning, Windows cmd /c npx wrapping, and loopback NO_PROXY.",
+        "ru": "Проверенные быстрые MCP-коннекторы документации и веб-поиска с зеркалами реестров, оптимизацией для РФ/КНР, оберткой cmd /c npx и NO_PROXY."
+      },
+      "supported_os": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "target_apps": [
+        "claude-code",
+        "codex-cli",
+        "opencode",
+        "cline",
+        "cherry-studio"
+      ],
+      "audit_badge": {
+        "status": "verified",
+        "static_scan": "passed",
+        "estimated_static_tokens": 580,
+        "junction_safe_cleanup": true,
+        "last_audited": "2026-12-04",
+        "notes": "Includes only audited official Context7 and mcp-server-fetch connectors with mirror registries and loopback NO_PROXY.",
+        "computed_static_tokens": 940
+      },
+      "depends_on": [],
+      "conflicts_with": [],
+      "action_count": 6
+    }
+  ]
+}
