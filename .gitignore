@@ -1,0 +1,11 @@
+*.exe
+*.dmg
+*.tar.gz
+*.zip
+*.map
+*.pdb
+*.key
+*.pem
+.env*
+.DS_Store
+__pycache__/

@@ -8,8 +8,8 @@
     "portal_domain": "ad9.ai",
     "gateway_domain": "ad9.io"
   },
-  "key_id": "ad9-root-2026-v1",
-  "manifest_sha256": "bc55afe33e616cc1ba5b4a5c7eaf44bc450f2a431dde7bc21e4b03775f4545f1",
+  "key_id": "ad9-manifest-prod-2026-v1",
+  "manifest_sha256": "b263a254a66c9c34101a01b6b0fabeb7e7f4d65a3a3b95fe5e4698b1cee912ae",
   "apps": [
     {
       "id": "claude-code",

@@ -1,77 +1,75 @@
-# AgentDo v0.2.0 (Windows x64 & macOS Universal2)
+<div align="center">
+  <img src="docs/shots/lulu-icon.png" width="76" height="76" alt="AgentDo Lulu Mascot" />
+  <h1>AgentDo (ad9.ai)</h1>
+  <p><strong>One-Click AI App Installer, Scenario-First Tuning Companion &amp; Local Smart Gateway for Windows 10/11 &amp; macOS Universal2</strong></p>
+  <p>面向 Windows 10/11 与 macOS (Apple Silicon + Intel) 的轻量级 AI 软件一键装机、场景罗盘、高手秘籍调优与 1 秒快照回滚伴侣（内置助手：噜噜 🍊）</p>
+  <p>
+    <a href="https://github.com/ad9aio/AgentDo/releases/latest"><img src="https://img.shields.io/github/v/release/ad9aio/AgentDo?style=flat-square&color=d97757&label=Latest%20Release" alt="Latest Release" /></a>
+    <a href="https://github.com/ad9aio/AgentDo/releases"><img src="https://img.shields.io/github/downloads/ad9aio/AgentDo/total?style=flat-square&color=1f883d&label=Downloads" alt="GitHub Downloads" /></a>
+    <a href="https://github.com/ad9aio/AgentDo/stargazers"><img src="https://img.shields.io/github/stars/ad9aio/AgentDo?style=flat-square&color=f59e0b&label=Stars" alt="GitHub Stars" /></a>
+    <a href="https://github.com/ad9aio/AgentDo/actions/workflows/verify-manifests.yml"><img src="https://github.com/ad9aio/AgentDo/actions/workflows/verify-manifests.yml/badge.svg" alt="Verify Release Manifests" /></a>
+  </p>
+  <p>
+    <a href="https://ad9.ai">Official Website (ad9.ai)</a> ·
+    <a href="https://ad9.ai/guides">Practical AI Guides (/guides)</a> ·
+    <a href="https://github.com/ad9aio/AgentDo/releases/latest">Download v0.3.0 Installers</a> ·
+    <a href="docs/AgentDo_Official_Guide.pdf">Official PDF Guide</a> ·
+    <a href="SECURITY.md">Security Architecture</a>
+  </p>
+</div>
 
-## 中文发布说明
-
-**AgentDo v0.2.0** 是面向 Windows 10 / 11 与 macOS (Apple Silicon + Intel Universal2) 的 Apple HIG 极简风 AI 软件一键安装、场景罗盘选型、高手最佳实践调教与本地智能网关伴侣（内置助手：噜噜 🍊）。
-
-- **macOS (M 系列芯片 & Intel 通用版) 一行终端快速安装**（自动校验 SHA-256）：
-  ```sh
-  curl -fsSL https://ad9.io/mac | sh
-  ```
-  或直接下载安装包：[AgentDo-macOS-universal.dmg](https://ad9.io/download/mac)
-- **Windows 10 / 11 一行 PowerShell 快速安装**（自动校验 SHA-256）：
-  ```powershell
-  irm https://ad9.io/win | iex
-  ```
-  或直接下载安装包：[AgentDo-Setup-latest.exe](https://ad9.io/download/windows)
-- **v0.2.0 核心更新**：
-  - **原生 macOS Universal2 客户端正式上线**：单包同时原生支持 Apple Silicon (`arm64`) 与 Intel (`x86_64`)，静默常驻与秒级唤醒体验一致
-  - **3 秒场景罗盘 & 首日开箱指令**：面向听说过 Agent 但不知如何选型或提问的用户，按真实任务直给软件对比与一键复制开箱提示词，支持噜噜底部一键快问
-  - **Apple 原生跟随系统深色模式 (Dark Mode)**：桌面端与官网全量支持 `#000000` / `#1C1C1E` 原生暗色外观，自动跟随操作系统切换
-  - **全新三语实战指南频道 (`/guides`)**：访问 [https://ad9.ai/guides](https://ad9.ai/guides) 获取零门槛选型对比、提示词模板与省流攻略（支持 RSS 订阅 [https://ad9.ai/feed.xml](https://ad9.ai/feed.xml)）
-  - **22 款主流 AI 软件 + 9 套 Pro 秘籍 + 1 秒快照回滚**：Free 档提供 30 天免费精灵装机排障陪伴，Plus (¥115) / Pro (¥360) / Max (¥820) 解锁通用 `https://api.ad9.io` 密钥与全软件自动打通
-
----
-
-## English Release Notes
-
-**AgentDo v0.2.0** is a lightweight Apple HIG minimalist desktop AI installer, scenario-first setup companion (helper mascot: Lulu), and local smart gateway for **Windows 10/11 (x64)** and **macOS Universal2 (Apple Silicon + Intel)**.
-
-- **macOS Universal2 one-line install** (with automatic SHA-256 verification):
-  ```sh
-  curl -fsSL https://ad9.io/mac | sh
-  ```
-  Direct DMG download: [AgentDo-macOS-universal.dmg](https://ad9.io/download/mac)
-- **Windows 10/11 one-line PowerShell install** (with automatic SHA-256 verification):
-  ```powershell
-  irm https://ad9.io/win | iex
-  ```
-  Direct installer download: [AgentDo-Setup-latest.exe](https://ad9.io/download/windows)
-- **What is new in v0.2.0**:
-  - **Native macOS Universal2 release**: Single universal Mach-O bundle (`arm64` + `x86_64`) packaged as `.dmg` and `.tar.gz`
-  - **3-Second Scenario Compass & Day-1 Starter Prompts**: Plain-language tool comparisons, one-click copyable starter prompts, and Lulu quick-ask chips
-  - **Apple System Dark Mode**: Automatic OS-following `#000000` / `#1C1C1E` dark appearance across both desktop client and web portal (`DESIGN.md` included)
-  - **Practical AI Guides Channel (`/guides`)**: Read step-by-step tutorials and prompt playbooks at [https://ad9.ai/en/guides](https://ad9.ai/en/guides) (RSS: [https://ad9.ai/en/feed.xml](https://ad9.ai/en/feed.xml))
-  - **22 AI tools, 9 Pro tuning presets, and 1-second rollback snapshots**: Free 30-day Lulu setup companion, plus Plus / Pro / Max tiers unlocking universal `https://api.ad9.io` keys
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/shots/win11-workbench-zh-dark.png" />
+  <img src="docs/shots/win11-workbench-zh.png" alt="AgentDo v0.3.0 Workbench — Light and Dark Mode with 22 Authentic AI App Logos" width="100%" />
+</picture>
 
 ---
 
-## Описание релиза (Русский)
+## Quick Install / 一键极速安装 / Быстрая установка
 
-**AgentDo v0.2.0** — лёгкий минималистичный установщик ИИ-приложений в стиле Apple HIG, помощник по выбору сценариев и настройке (маскот Лулу) и локальный умный шлюз для **Windows 10/11 (x64)** и **macOS Universal2 (Apple Silicon и Intel)**.
+### Windows 10 / 11 (x64)
 
-- **Быстрая установка на macOS Universal2 в терминале** (с проверкой SHA-256):
-  ```sh
-  curl -fsSL https://ad9.io/mac | sh
-  ```
-  Прямая загрузка DMG: [AgentDo-macOS-universal.dmg](https://ad9.io/download/mac)
-- **Быстрая установка на Windows 10/11 в PowerShell** (с проверкой SHA-256):
+- **Direct Installer (`.exe`, ~4.0 MB)**: [**Download `AgentDo-0.3.0-windows-x64-setup.exe`**](https://github.com/ad9aio/AgentDo/releases/download/v0.3.0/AgentDo-0.3.0-windows-x64-setup.exe)
+- **One-Line PowerShell** (auto-verifies `SHA-256` before silent install):
   ```powershell
   irm https://ad9.io/win | iex
   ```
-  Прямая загрузка установщика: [AgentDo-Setup-latest.exe](https://ad9.io/download/windows)
-- **Новое в v0.2.0**:
-  - **Нативный клиент для macOS Universal2**: единый пакет для Apple Silicon (`arm64`) и Intel (`x86_64`) в форматах `.dmg` и `.tar.gz`
-  - **Компас сценариев за 3 секунды и готовые первые запросы**: понятное сравнение инструментов без сложного жаргона и быстрые подсказки Лулу
-  - **Системная тёмная тема Apple (`#000000` / `#1C1C1E`)**: автоматическое переключение вслед за ОС в клиенте и на сайте
-  - **Канал практических гайдов (`/guides`)**: инструкции и шаблоны запросов на [https://ad9.ai/ru/guides](https://ad9.ai/ru/guides) (RSS: [https://ad9.ai/ru/feed.xml](https://ad9.ai/ru/feed.xml))
+
+### macOS 11+ Universal2 (Apple Silicon M1–M4 + Intel)
+
+- **Direct Disk Image (`.dmg`, ~8.4 MB)**: [**Download `AgentDo-0.3.0-macos-universal.dmg`**](https://github.com/ad9aio/AgentDo/releases/download/v0.3.0/AgentDo-0.3.0-macos-universal.dmg)
+- **One-Line Terminal** (auto-verifies `SHA-256` and installs `/Applications/AgentDo.app`):
+  ```sh
+  curl -fsSL https://ad9.io/mac | sh
+  ```
 
 ---
 
-## SHA-256 Checksums
+## What's New in `v0.3.0`
 
-```text
-0388ae1769e7154b86c21416bfb524f4f4c7657a998b8876907877bcc93009bd  releases/AgentDo-Setup-latest.exe
-263396c83286fb755c7dcdd2596b2b2141c1ed5192866d4cb66be653a5e65019  releases/AgentDo-macOS-universal.dmg
-32fa0fe80f1b471c6253f48f0dd4cb5abcc07b2e73f884072f4ffb6a6989908c  releases/AgentDo-macOS-universal.tar.gz
-```
+- **22 Authentic Vector AI App Logos**: Instant visual recognition across the Desktop Workbench, Scenario Compass, and [ad9.ai/guides](https://ad9.ai/guides) in both Light and Dark OS modes.
+- **OS Keychain & Windows DPAPI Credential Vault**: Local API keys are stored in macOS Keychain (`io.ad9.AgentDo`) or Windows DPAPI (`CurrentUser`), scrubbed from plaintext disk state, and zeroized in memory.
+- **`v2` Sealed Envelope Security**: End-to-end `X25519 + HKDF-SHA256 + ChaCha20-Poly1305 + Ed25519` authenticated control-plane encryption, replay defense, and AV-clean reproducible PE/Mach-O builds (`CFG`, `/CETCOMPAT`, `/Brepro`).
+- **Official GitHub Releases & Signed Manifests**: Single canonical installers, `SHA256SUMS.txt`, and offline Ed25519-signed `manifest.signed.json` (`ad9-manifest-prod-2026-v1`).
+
+---
+
+## 22 Supported AI Apps & Agents
+
+| Category | Supported Tools |
+| --- | --- |
+| **Desktop Cowork & Coding Agents** | `Claude Desktop`, `Claude Code`, `Codex Desktop`, `Codex CLI`, `VS Code + Claude`, `TRAE`, `Cline`, `Kilo Code`, `Zed AI`, `T3 Code`, `OpenCode`, `Orca`, `CodeWhale` |
+| **24/7 Remote & Autonomous Agents** | `OpenClaw` (Feishu / Telegram), `Hermes Agent`, `Paseo`, `WorkBuddy` |
+| **Knowledge Base, Roleplay & Translation** | `Cherry Studio`, `SillyTavern`, `STranslate`, `CC Switch`, `Magpie` |
+
+---
+
+## Repository Contents
+
+- [`releases/manifest.json`](releases/manifest.json) & [`releases/manifest-mac.json`](releases/manifest-mac.json) — Live SHA-256 & version metadata consumed by `ad9.ai`, `win.ps1`, and `mac.sh`
+- [`releases/SHA256SUMS.txt`](releases/SHA256SUMS.txt) — Canonical SHA-256 checksums for `v0.3.0` release assets
+- [`blueprints/catalog.public.json`](blueprints/catalog.public.json) — Public index of all 22 AI tool blueprints and 9 Pro presets
+- [`docs/AgentDo_Official_Guide.pdf`](docs/AgentDo_Official_Guide.pdf) — Trilingual (`中文` / `English` / `Русский`) illustrated user manual
+- [`DESIGN.md`](DESIGN.md) & [`SECURITY.md`](SECURITY.md) — Design system specification & cryptographic security documentation
+
+If AgentDo saves you setup time, feel free to check out the [**v0.3.0 Release Notes**](https://github.com/ad9aio/AgentDo/releases/latest), react with 👍/🚀, or leave a ⭐ **Star** on this repository!

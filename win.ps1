@@ -29,6 +29,8 @@ Write-Host "[AgentDo] Base URL: $BaseUrl" -ForegroundColor Cyan
 $ManifestUrl = "$BaseUrl/download/windows/manifest.json"
 $PortalFallbackUrl = "https://ad9.io/download/windows"
 $PrimaryPortalUrl = "$BaseUrl/download/windows"
+$PrimaryLocalUrl = "$BaseUrl/download/windows?source=local"
+$PortalLocalFallbackUrl = "https://ad9.io/download/windows?source=local"
 $ExpectedSha256 = $null
 $GithubReleaseUrl = $null
 $ManifestDownloadUrl = $null
@@ -69,6 +71,12 @@ if (-not $CandidateUrls.Contains($PrimaryPortalUrl)) {
 }
 if (-not $CandidateUrls.Contains($PortalFallbackUrl)) {
     $CandidateUrls.Add($PortalFallbackUrl)
+}
+if (-not $CandidateUrls.Contains($PrimaryLocalUrl)) {
+    $CandidateUrls.Add($PrimaryLocalUrl)
+}
+if (-not $CandidateUrls.Contains($PortalLocalFallbackUrl)) {
+    $CandidateUrls.Add($PortalLocalFallbackUrl)
 }
 
 $InstallerPath = Join-Path $TempDir "AgentDo-Setup.exe"

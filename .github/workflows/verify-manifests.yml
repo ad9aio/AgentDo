@@ -1,0 +1,50 @@
+name: Verify Release Manifests & Install Scripts
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Manifest & Script Integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate JSON manifests, SHA-256 pins, and installer scripts
+        run: |
+          sh -n mac.sh
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import re
+
+          sha_re = re.compile(r"^[0-9a-f]{64}$")
+
+          win = json.loads(pathlib.Path("releases/manifest.json").read_text("utf-8"))
+          mac = json.loads(pathlib.Path("releases/manifest-mac.json").read_text("utf-8"))
+          cat = json.loads(pathlib.Path("blueprints/catalog.public.json").read_text("utf-8"))
+
+          assert win["product"] == "AgentDo" and win["version"] == "0.3.0"
+          assert sha_re.match(win["sha256"])
+          assert "/releases/download/v0.3.0/AgentDo-0.3.0-windows-x64-setup.exe" in win["download_url"]
+
+          assert mac["product"] == "AgentDo" and mac["version"] == "0.3.0"
+          assert mac["architectures"] == ["arm64", "x86_64"]
+          assert sha_re.match(mac["sha256"]) and sha_re.match(mac["tarball_sha256"])
+          assert "/releases/download/v0.3.0/AgentDo-0.3.0-macos-universal.dmg" in mac["download_url"]
+          assert "/releases/download/v0.3.0/AgentDo-0.3.0-macos-universal.tar.gz" in mac["tarball_url"]
+
+          assert len(cat["apps"]) == 22 and len(cat["presets"]) == 9
+
+          ps1_raw = pathlib.Path("win.ps1").read_bytes()
+          assert not ps1_raw.startswith(b"\xef\xbb\xbf"), "win.ps1 must not contain UTF-8 BOM"
+          assert all(b < 128 for b in ps1_raw), "win.ps1 must remain pure 7-bit ASCII"
+          print("All release manifests, SHA-256 digests, and installer scripts verified.")
+          PY
