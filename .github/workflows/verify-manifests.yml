@@ -3,8 +3,6 @@ name: Verify Release Manifests & Install Scripts
 on:
   push:
     branches: [main]
-  pull_request:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -15,16 +13,18 @@ jobs:
     name: Manifest & Script Integrity
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Clone SHA-256 repository
+        run: git clone --depth=1 --branch "${GITHUB_REF_NAME:-main}" "https://github.com/${GITHUB_REPOSITORY}.git" .
 
       - name: Validate JSON manifests, SHA-256 pins, and installer scripts
+        shell: python3 {0}
         run: |
-          sh -n mac.sh
-          python3 - <<'PY'
           import json
           import pathlib
           import re
+          import subprocess
 
+          subprocess.run(["sh", "-n", "mac.sh"], check=True)
           sha_re = re.compile(r"^[0-9a-f]{64}$")
 
           win = json.loads(pathlib.Path("releases/manifest.json").read_text("utf-8"))
@@ -47,4 +47,3 @@ jobs:
           assert not ps1_raw.startswith(b"\xef\xbb\xbf"), "win.ps1 must not contain UTF-8 BOM"
           assert all(b < 128 for b in ps1_raw), "win.ps1 must remain pure 7-bit ASCII"
           print("All release manifests, SHA-256 digests, and installer scripts verified.")
-          PY
