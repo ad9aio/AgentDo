@@ -121,6 +121,21 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.11.0`
+
+- **Time-Aware & Version-Aware AI Knowledge Engine (`OKF v0.3`)**: Upgraded backend knowledge retrieval to hybrid **Dense Vector + BM25 + Neural Reranker** with freshness decay, software version-range awareness, and strict off-topic noise gating — so AgentDo surfaces exact, up-to-date AI CLI / MCP / IDE fixes rather than stale generic tips.
+- **Real-Time Daily Quota Metering & 1-Click Higher-Tier VIP Upgrades**: Every AI assistant turn now updates your live daily quota immediately (`$5.00 → $4.99` on turn 1), introduces distinct visual VIP badges (**`✦ PLUS`**, **`👑 PRO`**, **`💎 MAX`**) plus a subtle celebration effect on activation, and enables **1-click upgrades** from Plus → Pro / Max directly inside the desktop app with automatic pro-rata bonus days.
+- **Built-In Desktop "Check for Updates" (`Settings → About` & Sidebar)**: Check for new SHA-256 verified macOS Universal2 & Windows x64 releases in 1 click without leaving AgentDo.
+- **Streamlined Mobile QR Checkout**: Desktop QR checkout now prioritizes seamless 1-tap mobile payment channels (Alipay / Card / Crypto) while PC Web Checkout keeps full WeChat Pay + Alipay + Card support.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/shots/v011-about-updates-en-dark.png" />
+  <img src="docs/shots/v011-about-updates-en.png" alt="AgentDo v0.11.0 Built-In Check for Updates & Open-Source Code Signing" width="100%" />
+</picture>
+
+<details>
+<summary><strong>Previous Release: v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.10.0`
 
 - **Account-Verified Free AI Quota & Clean Guest Preview**: Browse all 96 offline guides, inspect local PC health, and preview your local AI Usage Report with zero login; 1-click free sign-in (Email verification code or Google OAuth) unlocks your daily free built-in AI assistant quota, 1-click installs, optimizer, and HD PNG/PDF poster export.
@@ -128,6 +143,8 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 - **Sealed Envelope v2 Encrypted Diagnostics (Opt-Out Anytime)**: Privacy-first behavioral diagnostics encrypted end-to-end with `X25519 + HKDF-SHA256 + ChaCha20-Poly1305` (zero prompts, zero code, zero local paths, zero API keys; instant 1-click toggle in **Settings → General** that drains the local queue immediately).
 - **1-Click Tool Upgrades & Poster Studio Polish**: Automatic outdated-CLI & hidden-cap detection across 6 flagship AI tools plus uniform toolbar alignment in Poster Studio.
 
+
+</details>
 ---
 
 ## 🧰 22 Supported AI Apps & Agents
