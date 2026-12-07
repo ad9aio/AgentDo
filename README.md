@@ -1,75 +1,158 @@
 <div align="center">
-  <img src="docs/shots/lulu-icon.png" width="76" height="76" alt="AgentDo Lulu Mascot" />
-  <h1>AgentDo (ad9.ai)</h1>
-  <p><strong>One-Click AI App Installer, Scenario-First Tuning Companion &amp; Local Smart Gateway for Windows 10/11 &amp; macOS Universal2</strong></p>
-  <p>面向 Windows 10/11 与 macOS (Apple Silicon + Intel) 的轻量级 AI 软件一键装机、场景罗盘、高手秘籍调优与 1 秒快照回滚伴侣（内置助手：噜噜 🍊）</p>
+  <img src="docs/shots/agentdo-icon.png" width="84" height="84" alt="AgentDo by AD9" />
+  <h1>AgentDo <small>(by AD9)</small></h1>
+  <p><strong>Free, Lightweight Rust Desktop AI Co-Pilot for Windows &amp; macOS Universal2</strong></p>
+  <p>1-Click Install, Quirk-Fix, Upgrade &amp; Full-Power Config Tuning for 22 AI Tools · 96 Offline Guides · Offline AI Usage Report Studio · 1-Second Rollback</p>
   <p>
-    <a href="https://github.com/ad9aio/AgentDo/releases/latest"><img src="https://img.shields.io/github/v/release/ad9aio/AgentDo?style=flat-square&color=d97757&label=Latest%20Release" alt="Latest Release" /></a>
-    <a href="https://github.com/ad9aio/AgentDo/releases"><img src="https://img.shields.io/github/downloads/ad9aio/AgentDo/total?style=flat-square&color=1f883d&label=Downloads" alt="GitHub Downloads" /></a>
-    <a href="https://github.com/ad9aio/AgentDo/stargazers"><img src="https://img.shields.io/github/stars/ad9aio/AgentDo?style=flat-square&color=f59e0b&label=Stars" alt="GitHub Stars" /></a>
-    <a href="https://github.com/ad9aio/AgentDo/actions/workflows/verify-manifests.yml"><img src="https://github.com/ad9aio/AgentDo/actions/workflows/verify-manifests.yml/badge.svg" alt="Verify Release Manifests" /></a>
+    <sub>
+      🇨🇳 面向 Windows &amp; macOS 的轻量级 AI 桌面副驾驶：22 款 AI 工具一键装机/升级/满血调优 · 96 篇离线指南 · 本地防伪 AI 战报工坊 · 1 秒快照回滚
+      <br />
+      🇷🇺 Лёгкий open-source ИИ-помощник на Rust для Windows и macOS: установка, ремонт и настройка 22 ИИ-инструментов в 1 клик · 96 офлайн-гайдов · локальные ИИ-отчёты · откат за 1 сек
+    </sub>
   </p>
+
   <p>
-    <a href="https://ad9.ai">Official Website (ad9.ai)</a> ·
-    <a href="https://ad9.ai/guides">Practical AI Guides (/guides)</a> ·
-    <a href="https://github.com/ad9aio/AgentDo/releases/latest">Download v0.3.0 Installers</a> ·
-    <a href="docs/AgentDo_Official_Guide.pdf">Official PDF Guide</a> ·
-    <a href="SECURITY.md">Security Architecture</a>
+    <a href="https://github.com/ad9aio/AgentDo/releases/latest"><img src="https://img.shields.io/github/v/release/ad9aio/AgentDo?style=for-the-badge&color=d97757&label=Latest%20Release" alt="Latest Release" /></a>
+    <a href="https://github.com/ad9aio/AgentDo/releases"><img src="https://img.shields.io/github/downloads/ad9aio/AgentDo/total?style=for-the-badge&color=15803d&label=Downloads" alt="Downloads" /></a>
+    <a href="https://github.com/ad9aio/AgentDo/stargazers"><img src="https://img.shields.io/github/stars/ad9aio/AgentDo?style=for-the-badge&color=d97706&label=Stars" alt="Stars" /></a>
+    <a href="https://github.com/ad9aio/AgentDo/actions/workflows/verify-manifests.yml"><img src="https://img.shields.io/github/actions/workflow/status/ad9aio/AgentDo/verify-manifests.yml?style=for-the-badge&label=SHA-256%20Verified" alt="Verify Release Manifests" /></a>
+  </p>
+
+  <p>
+    <a href="https://ad9.ai/en/"><strong>🌐 Official Site (EN)</strong></a> ·
+    <a href="https://ad9.ai/zh/"><strong>🇨🇳 中文官网</strong></a> ·
+    <a href="https://ad9.ai/ru/"><strong>🇷🇺 Сайт (RU)</strong></a> ·
+    <a href="https://ad9.ai/en/guides"><strong>📚 96 AI Guides</strong></a> ·
+    <a href="https://github.com/ad9aio/AgentDo/releases/latest"><strong>⬇️ Download Latest</strong></a> ·
+    <a href="SECURITY.md"><strong>🔒 Security</strong></a>
   </p>
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/shots/win11-workbench-zh-dark.png" />
-  <img src="docs/shots/win11-workbench-zh.png" alt="AgentDo v0.3.0 Workbench — Light and Dark Mode with 22 Authentic AI App Logos" width="100%" />
-</picture>
+<br />
+
+<div align="center">
+  <img src="docs/shots/agentdo-walkthrough-en.gif" alt="AgentDo Desktop Live Walkthrough — Workbench, 1-Click Optimizer, Offline AI Report Studio, and 96 Playbooks" width="96%" />
+</div>
 
 ---
 
-## Quick Install / 一键极速安装 / Быстрая установка
+## ⚡ 30-Second Quick Install (Free Forever Core · SHA-256 Verified)
 
-### Windows 10 / 11 (x64)
+> **Free Forever Local Core (`$0`)**: Install & manage all 22 AI apps, use your official subscriptions or own API keys (BYOK), read all 96 offline guides, and preview your local AI Usage Report. Free 1-click sign-in (Google or Email code) unlocks **$5/day free built-in AI assistant quota for 30 days**, 1-click installs/optimizer, and unlimited HD PNG/PDF report exports.
 
-- **Direct Installer (`.exe`, ~4.0 MB)**: [**Download `AgentDo-0.3.0-windows-x64-setup.exe`**](https://github.com/ad9aio/AgentDo/releases/download/v0.3.0/AgentDo-0.3.0-windows-x64-setup.exe)
-- **One-Line PowerShell** (auto-verifies `SHA-256` before silent install):
-  ```powershell
-  irm https://ad9.io/win | iex
-  ```
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### macOS 11+ Universal2 (Apple Silicon M1–M4 + Intel)
+### 🍎 macOS 11+ Universal2 (Apple Silicon M1–M4 + Intel)
 
-- **Direct Disk Image (`.dmg`, ~8.4 MB)**: [**Download `AgentDo-0.3.0-macos-universal.dmg`**](https://github.com/ad9aio/AgentDo/releases/download/v0.3.0/AgentDo-0.3.0-macos-universal.dmg)
-- **One-Line Terminal** (auto-verifies `SHA-256` and installs `/Applications/AgentDo.app`):
+- **Direct Disk Image (`.dmg`)**: [**Download Latest `.dmg`**](https://github.com/ad9aio/AgentDo/releases/latest)
+- **One-Line Terminal** (SHA-256 verified, installs `/Applications/AgentDo.app`):
   ```sh
   curl -fsSL https://ad9.io/mac | sh
   ```
 
+</td>
+<td width="50%" valign="top">
+
+### 🪟 Windows 10 / 11 (x64)
+
+- **Direct Installer (`.exe`, ~5 MB)**: [**Download Latest `.exe`**](https://github.com/ad9aio/AgentDo/releases/latest)
+- **One-Line PowerShell** (SHA-256 verified, silent install):
+  ```powershell
+  irm https://ad9.io/win | iex
+  ```
+
+</td>
+</tr>
+</table>
+
 ---
 
-## What's New in `v0.3.0`
+## ✨ Why Developers, Students & Teams Switch to AgentDo
 
-- **22 Authentic Vector AI App Logos**: Instant visual recognition across the Desktop Workbench, Scenario Compass, and [ad9.ai/guides](https://ad9.ai/guides) in both Light and Dark OS modes.
-- **OS Keychain & Windows DPAPI Credential Vault**: Local API keys are stored in macOS Keychain (`io.ad9.AgentDo`) or Windows DPAPI (`CurrentUser`), scrubbed from plaintext disk state, and zeroized in memory.
-- **`v2` Sealed Envelope Security**: End-to-end `X25519 + HKDF-SHA256 + ChaCha20-Poly1305 + Ed25519` authenticated control-plane encryption, replay defense, and AV-clean reproducible PE/Mach-O builds (`CFG`, `/CETCOMPAT`, `/Brepro`).
-- **Official GitHub Releases & Signed Manifests**: Single canonical installers, `SHA256SUMS.txt`, and offline Ed25519-signed `manifest.signed.json` (`ad9-manifest-prod-2026-v1`).
+### 1. Unified AI Workbench, 500ms Auto-Doctor & 1-Second Rollback
+Stop wasting evenings debugging Windows UTF-8 BOM crashes, MSIX virtualized directories, or dead localhost proxy ports (`:15721` / `:3425`). AgentDo detects your local AI environment, snapshots every config with **SHA-256 before writing**, and lets you roll back byte-for-byte in **1 second** with live ThinkingTrace & 5-stage ExecutionTimeline feedback.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/shots/workbench-en-dark.png" />
+  <img src="docs/shots/workbench-en.png" alt="AgentDo Unified AI Workbench (Light & Dark Mode)" width="100%" />
+</picture>
 
 ---
 
-## 22 Supported AI Apps & Agents
+### 2. 1-Click AI Tool Upgrades & Full-Power Config Optimizer
+AI CLI tools ship breaking updates weekly and often ship with conservative defaults (for example, auto-compacting Claude Code at 400K even on 1M-context models, or disabling prompt cache). AgentDo audits **Claude Code, Codex CLI, Gemini CLI, OpenCode, OpenClaw, and Aider**, upgrades outdated CLIs, and losslessly unlocks full context windows & reasoning budgets in 1 click.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/shots/optimizer-en-dark.png" />
+  <img src="docs/shots/optimizer-en.png" alt="AgentDo 1-Click AI Tool Upgrade & Full-Power Config Optimizer" width="100%" />
+</picture>
+
+---
+
+### 3. Offline AI Usage Report & AD9 Watermark Poster Studio
+Scan your local AI tool logs **100% offline** (zero code, zero prompts, zero files uploaded) to visualize multi-tool token throughput, cache hit ratio, active streaks, and daily rhythm. Preview freely anytime; sign in for free to customize your handle and export cryptographically stamped **HD PNG & PDF posters** for resumes, portfolios, team reviews, and social sharing.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/shots/report-en-dark.png" />
+  <img src="docs/shots/report-en.png" alt="AgentDo Offline AI Usage Report & AD9 Watermark Poster Studio" width="100%" />
+</picture>
+
+---
+
+### 4. 96 Built-In Offline Guides + 7 Executable Playbooks
+Not only for software engineers — built for **students** (100-page PDF & thesis analysis with anti-hallucination prompts), **job seekers** (shipping real Vibe Coding portfolio mini-apps), and **white-collar knowledge workers** moving beyond basic chat boxes without terminal fear. All 96 guides are embedded offline inside the desktop app.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/shots/playbooks-en-dark.png" />
+  <img src="docs/shots/playbooks-en.png" alt="AgentDo 96 Offline Guides and 7 Curated Executable Playbooks" width="100%" />
+</picture>
+
+---
+
+### 5. Free Forever with Official Subscriptions / BYOK + Optional Universal Quota
+Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys forever at `$0`. If you prefer one daily-reset universal balance across all 22 tools without juggling 4 separate subscriptions, optional paid plans (`api.ad9.io`) auto-bind every installed tool in 3 seconds.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/shots/paid-key-en-dark.png" />
+  <img src="docs/shots/paid-key-en.png" alt="AgentDo BYOK & Optional Unified Compute Console" width="100%" />
+</picture>
+
+---
+
+## 🆕 What's New in `v0.10.0`
+
+- **Account-Verified Free AI Quota & Clean Guest Preview**: Browse all 96 offline guides, inspect local PC health, and preview your local AI Usage Report with zero login; 1-click free sign-in (Email verification code or Google OAuth) unlocks your daily free built-in AI assistant quota, 1-click installs, optimizer, and HD PNG/PDF poster export.
+- **Native macOS Single-Window Focus & Seamless OAuth Sync**: Fixed duplicate Chromium `--app` windows on macOS using Zero-TCC foreground window activation (`NSRunningApplication`) and real-time local SSE (`/api/events`) login sync — browser OAuth callbacks now close cleanly and sync your open desktop window instantaneously.
+- **Sealed Envelope v2 Encrypted Diagnostics (Opt-Out Anytime)**: Privacy-first behavioral diagnostics encrypted end-to-end with `X25519 + HKDF-SHA256 + ChaCha20-Poly1305` (zero prompts, zero code, zero local paths, zero API keys; instant 1-click toggle in **Settings → General** that drains the local queue immediately).
+- **1-Click Tool Upgrades & Poster Studio Polish**: Automatic outdated-CLI & hidden-cap detection across 6 flagship AI tools plus uniform toolbar alignment in Poster Studio.
+
+---
+
+## 🧰 22 Supported AI Apps & Agents
 
 | Category | Supported Tools |
 | --- | --- |
-| **Desktop Cowork & Coding Agents** | `Claude Desktop`, `Claude Code`, `Codex Desktop`, `Codex CLI`, `VS Code + Claude`, `TRAE`, `Cline`, `Kilo Code`, `Zed AI`, `T3 Code`, `OpenCode`, `Orca`, `CodeWhale` |
-| **24/7 Remote & Autonomous Agents** | `OpenClaw` (Feishu / Telegram), `Hermes Agent`, `Paseo`, `WorkBuddy` |
-| **Knowledge Base, Roleplay & Translation** | `Cherry Studio`, `SillyTavern`, `STranslate`, `CC Switch`, `Magpie` |
+| **Desktop Cowork & Coding Agents** | `Claude Code`, `Claude Desktop`, `Codex CLI`, `Codex Desktop`, `VS Code + Claude`, `TRAE`, `Cline`, `Kilo Code`, `Zed AI`, `T3 Code`, `OpenCode`, `Orca`, `CodeWhale` |
+| **24/7 Autonomous & Chat Assistants** | `OpenClaw` (Telegram / Feishu), `Hermes Agent`, `Paseo`, `WorkBuddy` |
+| **Knowledge Base, Translation & Roleplay** | `Cherry Studio`, `SillyTavern`, `STranslate`, `CC Switch`, `Magpie` |
 
 ---
 
-## Repository Contents
+## 🔒 Security & Privacy by Design
 
-- [`releases/manifest.json`](releases/manifest.json) & [`releases/manifest-mac.json`](releases/manifest-mac.json) — Live SHA-256 & version metadata consumed by `ad9.ai`, `win.ps1`, and `mac.sh`
-- [`releases/SHA256SUMS.txt`](releases/SHA256SUMS.txt) — Canonical SHA-256 checksums for `v0.3.0` release assets
-- [`blueprints/catalog.public.json`](blueprints/catalog.public.json) — Public index of all 22 AI tool blueprints and 9 Pro presets
-- [`docs/AgentDo_Official_Guide.pdf`](docs/AgentDo_Official_Guide.pdf) — Trilingual (`中文` / `English` / `Русский`) illustrated user manual
-- [`DESIGN.md`](DESIGN.md) & [`SECURITY.md`](SECURITY.md) — Design system specification & cryptographic security documentation
+- **OS Credential Vault**: Local secrets are stored in **macOS Keychain** (`io.ad9.AgentDo`) or **Windows DPAPI** (`CurrentUser`), scrubbed from plaintext disk state, and zeroized in memory (`zeroize`).
+- **Sealed Envelope v2 Control Plane**: End-to-end `X25519 + HKDF-SHA256 + ChaCha20-Poly1305 + Ed25519` authenticated encryption with replay-nonce protection and anti-downgrade verification.
+- **100% Local Config & Report Processing**: Usage reports and config snapshots stay strictly on your machine (`127.0.0.1` loopback with per-launch random token).
+- **Reproducible Signed Releases**: Every release publishes canonical installers, `SHA256SUMS.txt`, and offline Ed25519-signed `manifest.signed.json`. See [`SECURITY.md`](SECURITY.md) & [`SIGNING_POLICY.md`](SIGNING_POLICY.md).
 
-If AgentDo saves you setup time, feel free to check out the [**v0.3.0 Release Notes**](https://github.com/ad9aio/AgentDo/releases/latest), react with 👍/🚀, or leave a ⭐ **Star** on this repository!
+---
+
+## 💬 Community, Docs & Support
+
+- **Portal**: [ad9.ai/en](https://ad9.ai/en/) · [ad9.ai/zh](https://ad9.ai/zh/) · [ad9.ai/ru](https://ad9.ai/ru/)
+- **Practical Guides**: [ad9.ai/en/guides](https://ad9.ai/en/guides) · [Official PDF Guide](docs/AgentDo_Official_Guide.pdf)
+- **Support & Feedback**: `ad9aio@gmail.com` or [GitHub Issues](https://github.com/ad9aio/AgentDo/issues)
+
+If AgentDo saves you setup hours or unlocks full performance for your AI tools, drop a ⭐ **Star** on this repo!

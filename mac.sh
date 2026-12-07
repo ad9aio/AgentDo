@@ -30,7 +30,7 @@ if curl -fsSL "$BASE_URL/download/mac/manifest.json" -o "$MANIFEST_PATH" 2>/dev/
   EXPECTED_SHA256="$(sed -n 's/.*"tarball_sha256"[[:space:]]*:[[:space:]]*"\([0-9a-fA-F]\{64\}\)".*/\1/p' "$MANIFEST_PATH" | head -n 1 | tr '[:upper:]' '[:lower:]' || true)"
 fi
 
-GITHUB_TARBALL_URL="https://github.com/ad9aio/AgentDo/releases/download/v0.3.0/AgentDo-0.3.0-macos-universal.tar.gz"
+GITHUB_TARBALL_URL="https://github.com/ad9aio/AgentDo/releases/download/v0.10.0/AgentDo-0.10.0-macos-universal.tar.gz"
 PORTAL_TARBALL_URL="${BASE_URL}/download/mac?artifact=tar.gz&source=local"
 FALLBACK_TARBALL_URL="https://ad9.io/download/mac?artifact=tar.gz&source=local"
 
@@ -89,9 +89,16 @@ echo "[AgentDo] Installing to $TARGET_APP ..."
 pkill -TERM -f "AgentDo.app/Contents/MacOS/AgentDo" >/dev/null 2>&1 || true
 rm -rf "$TARGET_APP"
 cp -R "$SOURCE_APP" "$TARGET_APP"
+chmod 0755 "$TARGET_APP/Contents/MacOS/AgentDo"
 
 if command -v xattr >/dev/null 2>&1; then
   xattr -dr com.apple.quarantine "$TARGET_APP" >/dev/null 2>&1 || true
+fi
+
+if command -v codesign >/dev/null 2>&1; then
+  if ! codesign --verify --deep --strict "$TARGET_APP" >/dev/null 2>&1; then
+    codesign --force --deep --sign - "$TARGET_APP" >/dev/null 2>&1 || true
+  fi
 fi
 
 if [ "${AD9_INSTALL_LAUNCHAGENT:-0}" = "1" ]; then

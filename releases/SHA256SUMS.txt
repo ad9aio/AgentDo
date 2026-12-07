@@ -1,5 +1,5 @@
-d94559bac6222bf0299504cc7658b08027966a0adb2547512a686d6fded128a3  AgentDo-0.3.0-windows-x64-setup.exe
-86feb88ed57e90d439c867640f3bdcec7218d8fe3592162e5ea89e81bf35ec57  AgentDo-0.3.0-macos-universal.dmg
-471d7809eb0fb6ccafaf86f091503533cfac3f46c24146cce4a8279b9f2d3758  AgentDo-0.3.0-macos-universal.tar.gz
-cc4ac0b38a52daa059e953bf764f85d878962065107a88b4f88b6aa062d58d2d  manifest.signed.json
+2a7e50eb68c08496080f68af638cd74efb1ca92dd4101b0512d195f83e722a88  AgentDo-0.10.0-windows-x64-setup.exe
+d3e9f0bb73c8bef495aaf20ee2e4226ddf043cdb34b9bc21d50788ea802dd06a  AgentDo-0.10.0-macos-universal.dmg
+fcc1ba60545c8562f2eb7893dabb6f59f43939e98efeac3eec454267bcb0f785  AgentDo-0.10.0-macos-universal.tar.gz
+6e063e0463af0f83b38c8be21c7a5f8985e8da4e809d0edd1b7b373764123d73  manifest.signed.json
 4e7e3a08b0c09c41bcc6c5108256ef4afb07656d5a2670fc8d84165ae5b6603f  AgentDo_Official_Guide.pdf
