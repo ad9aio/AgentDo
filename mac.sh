@@ -30,7 +30,7 @@ if curl -fsSL "$BASE_URL/download/mac/manifest.json" -o "$MANIFEST_PATH" 2>/dev/
   EXPECTED_SHA256="$(sed -n 's/.*"tarball_sha256"[[:space:]]*:[[:space:]]*"\([0-9a-fA-F]\{64\}\)".*/\1/p' "$MANIFEST_PATH" | head -n 1 | tr '[:upper:]' '[:lower:]' || true)"
 fi
 
-GITHUB_TARBALL_URL="https://github.com/ad9aio/AgentDo/releases/download/v0.11.0/AgentDo-0.11.0-macos-universal.tar.gz"
+GITHUB_TARBALL_URL="https://github.com/ad9aio/AgentDo/releases/download/v0.12.0/AgentDo-0.12.0-macos-universal.tar.gz"
 PORTAL_TARBALL_URL="${BASE_URL}/download/mac?artifact=tar.gz&source=local"
 FALLBACK_TARBALL_URL="https://ad9.io/download/mac?artifact=tar.gz&source=local"
 

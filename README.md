@@ -121,6 +121,20 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.12.0`
+
+- **AI-Native Right Context Deck (`Cmd+.` on macOS · `Ctrl+Shift+.` on Windows)**: Open a non-intrusive, resizable side-by-side workspace inside AI Chat with 4 dedicated inspectors — **Live OKF v0.3 Knowledge Cards** (trust badges, verification dates, OS/version warnings, L1/L2 steps & verbatim copyable snippets), **PC Actions & 1-Second SHA-256 Rollback**, **Code / Config / Table Artifacts** (with 1-click download & CSV export), and **Playbook Previews**. Smartly auto-collapses the sidebar on 1280px laptops and restores on close with zero layout thrashing.
+- **Customizable Send Shortcuts & 3-Layer CJK IME Protection**: Toggle between **`Enter`**, **`⌘/Ctrl+Enter`** (recommended for multi-line & CJK IME input), and **`Shift+Enter`** directly from the composer footer or **Settings → General**, with auto-growing multi-line composer and macOS WKWebView composition race guards.
+- **UI & i18n Polish**: Crisp single-line VIP badges (`✦ PLUS`, `👑 PRO`, `💎 MAX`) with full balance visibility and 6-locale update version interpolation (`✓ Up to date (v0.12.0)`).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/shots/v012-right-deck-en-dark.png" />
+  <img src="docs/shots/v012-right-deck-en.png" alt="AgentDo v0.12.0 AI-Native Right Context Deck with Live OKF v0.3 Knowledge Inspector" width="100%" />
+</picture>
+
+<details>
+<summary><strong>Previous Releases: v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.11.0`
 
 - **Time-Aware & Version-Aware AI Knowledge Engine (`OKF v0.3`)**: Upgraded backend knowledge retrieval to hybrid **Dense Vector + BM25 + Neural Reranker** with freshness decay, software version-range awareness, and strict off-topic noise gating — so AgentDo surfaces exact, up-to-date AI CLI / MCP / IDE fixes rather than stale generic tips.
@@ -133,8 +147,6 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
   <img src="docs/shots/v011-about-updates-en.png" alt="AgentDo v0.11.0 Built-In Check for Updates & Open-Source Code Signing" width="100%" />
 </picture>
 
-<details>
-<summary><strong>Previous Release: v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.10.0`
 
