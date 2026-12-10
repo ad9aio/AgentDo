@@ -22,45 +22,47 @@ mkdir -p "$EXTRACT_DIR"
 echo "[AgentDo] Installing AgentDo for macOS (Universal arm64 + x86_64)..."
 echo "[AgentDo] Base URL: $BASE_URL"
 
-EXPECTED_SHA256=""
-MANIFEST_TARBALL_URL=""
+# Fail closed: the release manifest is the only source of the archive URL and its SHA-256. If it
+# cannot be fetched or lacks either field, stop here and download nothing (no unverified fallback).
+manifest_unavailable() {
+  echo "[AgentDo] Error: couldn't reach $BASE_URL ($1); check your network or try again." >&2
+  exit 1
+}
 
-if curl -fsSL "$BASE_URL/download/mac/manifest.json" -o "$MANIFEST_PATH" 2>/dev/null; then
-  MANIFEST_TARBALL_URL="$(sed -n 's/.*"tarball_url"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' "$MANIFEST_PATH" | head -n 1 || true)"
-  EXPECTED_SHA256="$(sed -n 's/.*"tarball_sha256"[[:space:]]*:[[:space:]]*"\([0-9a-fA-F]\{64\}\)".*/\1/p' "$MANIFEST_PATH" | head -n 1 | tr '[:upper:]' '[:lower:]' || true)"
+if ! curl -fsSL "$BASE_URL/download/mac/manifest.json" -o "$MANIFEST_PATH" 2>/dev/null; then
+  manifest_unavailable "release manifest download failed"
+fi
+MANIFEST_TARBALL_URL="$(sed -n 's/.*"tarball_url"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' "$MANIFEST_PATH" | head -n 1 || true)"
+EXPECTED_SHA256="$(sed -n 's/.*"tarball_sha256"[[:space:]]*:[[:space:]]*"\([0-9a-fA-F]\{64\}\)".*/\1/p' "$MANIFEST_PATH" | head -n 1 | tr '[:upper:]' '[:lower:]' || true)"
+if [ -z "$MANIFEST_TARBALL_URL" ] || [ -z "$EXPECTED_SHA256" ]; then
+  manifest_unavailable "release manifest has no tarball_url or tarball_sha256"
 fi
 
-GITHUB_TARBALL_URL="https://github.com/ad9aio/AgentDo/releases/download/v0.12.0/AgentDo-0.12.0-macos-universal.tar.gz"
+# Mirrors of the same archive; every download must match the manifest's SHA-256.
 PORTAL_TARBALL_URL="${BASE_URL}/download/mac?artifact=tar.gz&source=local"
 FALLBACK_TARBALL_URL="https://ad9.io/download/mac?artifact=tar.gz&source=local"
 
-DOWNLOADED=0
-for URL in "$MANIFEST_TARBALL_URL" "$GITHUB_TARBALL_URL" "$PORTAL_TARBALL_URL" "$FALLBACK_TARBALL_URL"; do
-  if [ -z "$URL" ]; then
+VERIFIED=0
+for URL in "$MANIFEST_TARBALL_URL" "$PORTAL_TARBALL_URL" "$FALLBACK_TARBALL_URL"; do
+  echo "[AgentDo] Downloading archive from $URL ..."
+  rm -f "$ARCHIVE_PATH"
+  if ! curl -fsSL "$URL" -o "$ARCHIVE_PATH" || [ ! -s "$ARCHIVE_PATH" ]; then
+    echo "[AgentDo] Download failed from $URL; trying the next mirror..." >&2
     continue
   fi
-  echo "[AgentDo] Downloading archive from $URL ..."
-  if curl -fsSL "$URL" -o "$ARCHIVE_PATH" && [ -s "$ARCHIVE_PATH" ]; then
-    DOWNLOADED=1
-    echo "[AgentDo] Download succeeded."
+  ACTUAL_SHA256="$(shasum -a 256 "$ARCHIVE_PATH" | awk '{print $1}' | tr '[:upper:]' '[:lower:]')"
+  echo "[AgentDo] Archive SHA-256: $ACTUAL_SHA256"
+  if [ "$ACTUAL_SHA256" = "$EXPECTED_SHA256" ]; then
+    VERIFIED=1
+    echo "[AgentDo] SHA-256 checksum verified."
     break
   fi
+  echo "[AgentDo] SHA-256 checksum mismatch from $URL (expected $EXPECTED_SHA256); trying the next mirror..." >&2
 done
 
-if [ "$DOWNLOADED" -ne 1 ]; then
-  echo "[AgentDo] Error: failed to download AgentDo macOS archive from all configured sources." >&2
+if [ "$VERIFIED" -ne 1 ]; then
+  echo "[AgentDo] Error: no download matched the release SHA-256 (checksum mismatch or download failed on every mirror). Nothing was installed." >&2
   exit 1
-fi
-
-ACTUAL_SHA256="$(shasum -a 256 "$ARCHIVE_PATH" | awk '{print $1}' | tr '[:upper:]' '[:lower:]')"
-echo "[AgentDo] Archive SHA-256: $ACTUAL_SHA256"
-
-if [ -n "$EXPECTED_SHA256" ]; then
-  if [ "$ACTUAL_SHA256" != "$EXPECTED_SHA256" ]; then
-    echo "[AgentDo] Error: SHA-256 checksum mismatch! Expected $EXPECTED_SHA256, got $ACTUAL_SHA256" >&2
-    exit 1
-  fi
-  echo "[AgentDo] SHA-256 checksum verified."
 fi
 
 tar -xzf "$ARCHIVE_PATH" -C "$EXTRACT_DIR"
@@ -86,7 +88,30 @@ fi
 
 TARGET_APP="$TARGET_DIR/AgentDo.app"
 echo "[AgentDo] Installing to $TARGET_APP ..."
-pkill -TERM -f "AgentDo.app/Contents/MacOS/AgentDo" >/dev/null 2>&1 || true
+# Stop a running AgentDo (window and daemon) and wait for it to exit before replacing the
+# bundle: on TERM the daemon shuts down gracefully, which can take a moment, and `open` below
+# would bring back the still-running old instance instead of starting the new version.
+# Match the process name exactly (not -f on the command line, which also matches a shell
+# that runs this script via `sh -c "$(curl ...)"`), and only this user's processes.
+APP_PROC_NAME="AgentDo"
+MY_UID="$(id -u)"
+if pgrep -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1; then
+  echo "[AgentDo] Stopping the running AgentDo ..."
+  pkill -TERM -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1 || true
+  WAITED=0
+  while pgrep -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1 && [ "$WAITED" -lt 20 ]; do
+    sleep 0.5
+    WAITED=$((WAITED + 1))
+  done
+  if pgrep -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1; then
+    pkill -KILL -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1 || true
+    sleep 1
+  fi
+  if pgrep -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1; then
+    echo "[AgentDo] Error: AgentDo is still running. Quit it and run this command again." >&2
+    exit 1
+  fi
+fi
 rm -rf "$TARGET_APP"
 cp -R "$SOURCE_APP" "$TARGET_APP"
 chmod 0755 "$TARGET_APP/Contents/MacOS/AgentDo"

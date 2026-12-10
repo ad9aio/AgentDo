@@ -38,7 +38,7 @@
 
 ## ⚡ 30-Second Quick Install (Free Forever Core · SHA-256 Verified)
 
-> **Free Forever Local Core (`$0`)**: Install & manage all 22 AI apps, use your official subscriptions or own API keys (BYOK), read all 96 offline guides, and preview your local AI Usage Report. Free 1-click sign-in (Google or Email code) unlocks **$5/day free built-in AI assistant quota for 30 days**, 1-click installs/optimizer, and unlimited HD PNG/PDF report exports.
+> **Free Forever Local Core (`$0`)**: Install & manage all 22 AI apps, use your official subscriptions or own API keys (BYOK), read all 96 offline guides, and preview your local AI Usage Report. Free 1-click sign-in (Google or Email code) unlocks **$5/day free built-in AI assistant quota for 7 days**, 1-click installs/optimizer, and unlimited HD PNG/PDF report exports.
 
 <table>
 <tr>
@@ -121,6 +121,17 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.13.0`
+
+- **Relay Connection Check (Relay Doctor)**: Under **Mastery → Relay connection check**, check Claude Code and Codex in one click (keys, base URLs, proxies and connectivity) and get a report in about 30 seconds. It only reads and never changes your configuration. Windows and macOS; needs the free sign-in and uses no cloud credit.
+- **Bring Your Own Relay**: Enter your own relay's base URLs (Anthropic and OpenAI) and key in **Settings**, and AgentDo's local gateway talks to your relay directly. The assistant's and the knowledge base's answers then follow your relay too, for example pointing you to your relay's dashboard for keys and quota.
+- **One-Click AI Tool Upgrade & Tuning Fixes**: One story for Claude Code's context window (200K after install, 1M if you turn it on when optimizing Claude Code in **Toolkit**). Your own settings such as `auto=false` are kept, tools that aren't installed show "Not detected", Google Antigravity's data in `~/.gemini` is no longer taken for Gemini CLI, and a run that didn't really finish no longer shows success.
+- **Installer & Install Script Fixes**: On Windows the installer now ships Microsoft's signed VC++ runtime with the app (fresh Windows 11 machines start AgentDo after install), waits for a running AgentDo to exit and checks the installed version. macOS needs macOS 11 or later (Apple silicon and Intel). `mac.sh` and `win.ps1` stop with an error when the release manifest can't be read, and install only downloads that match the manifest's SHA-256.
+- **Privacy Wording**: [`SIGNING_POLICY.md`](SIGNING_POLICY.md) now says what AgentDo does collect: encrypted product diagnostics are on by default and can be switched off in Settings, and messages sent to the built-in cloud assistant are stored with keys and passwords stripped, for up to 90 days. Details: <https://ad9.ai/en/privacy>.
+
+<details>
+<summary><strong>Previous Releases: v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.12.0`
 
 - **AI-Native Right Context Deck (`Cmd+.` on macOS · `Ctrl+Shift+.` on Windows)**: Open a non-intrusive, resizable side-by-side workspace inside AI Chat with 4 dedicated inspectors — **Live OKF v0.3 Knowledge Cards** (trust badges, verification dates, OS/version warnings, L1/L2 steps & verbatim copyable snippets), **PC Actions & 1-Second SHA-256 Rollback**, **Code / Config / Table Artifacts** (with 1-click download & CSV export), and **Playbook Previews**. Smartly auto-collapses the sidebar on 1280px laptops and restores on close with zero layout thrashing.
@@ -131,9 +142,6 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
   <source media="(prefers-color-scheme: dark)" srcset="docs/shots/v012-right-deck-en-dark.png" />
   <img src="docs/shots/v012-right-deck-en.png" alt="AgentDo v0.12.0 AI-Native Right Context Deck with Live OKF v0.3 Knowledge Inspector" width="100%" />
 </picture>
-
-<details>
-<summary><strong>Previous Releases: v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.11.0`
 

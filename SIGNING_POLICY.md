@@ -12,7 +12,7 @@ Free code signing on Windows is provided by [SignPath.io](https://signpath.io/),
 
 ### Privacy & Security Commitment
 
-- AgentDo does **not** collect telemetry, analytics, or user files.
+- AgentDo does **not** upload your source code, local files, or other AI tools' local chat history. Encrypted product diagnostics are on by default and can be switched off in Settings; messages you send to the built-in AgentDo cloud assistant are stored with keys and passwords stripped, for up to 90 days. Details: https://ad9.ai/en/privacy
 - API keys stored locally are protected via OS-native encrypted vaults (Windows DPAPI / macOS Keychain) and are never sent to third-party analytics endpoints.
 - Every local tool configuration edit creates a SHA-256 verified snapshot for 1-second rollback and preserves the user's existing official or BYOK API routes unless explicitly changed by the user.
 
