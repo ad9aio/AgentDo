@@ -121,6 +121,17 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.13.1`
+
+- **Install Keeps Your Own Relay Settings**: When a tool already points at your own relay (Claude Code, Codex, OpenCode, the Claude extension for VS Code, Zed and more), install and upgrade keep your address, key and model, and only fill in tuning that is missing. Your own "use built-in free model" setting in Trae is kept too. Permission lists (allow / deny / ask) and `NO_PROXY` are merged: AgentDo only adds what is missing.
+- **Free Installs No Longer Pick a Model**: Without an AgentDo plan or your own key, install leaves the tool's model, provider and key storage alone.
+- **Tuning & Network Repair Leave Your Relay Alone**: For Codex and Claude Code on your own relay, one-click tuning no longer changes the context window (no 1M), reasoning effort or model. For users without a paid plan, network repair lists leftover CC Switch / Magpie settings instead of pointing them at the AgentDo gateway, and does not probe the AgentDo cloud.
+- **No AgentDo Sales Pitch on Your Relay**: When you use your own relay (or partner mode), the app, tray, help and knowledge base show no AgentDo prices, plans or upgrade buttons; paid users can still renew and upgrade. In partner mode, help articles and answers show your relay's address and key, drop AgentDo sign-up and price lines, and keep download and install commands working.
+- **Other Fixes**: After you sign in, the install, preset, tuning run or question you started goes ahead without a second sign-in prompt. The app retries the desktop service at startup after 1, 3 and 10 seconds, and the main window tells you when your own key must be entered again. One tuning run per tool at a time, and a step that found no tool or couldn't write a config shows as failed, not "done". Known issues are listed in the [v0.13.1 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.13.1).
+
+<details>
+<summary><strong>Previous Releases: v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.13.0`
 
 - **Relay Connection Check (Relay Doctor)**: Under **Mastery → Relay connection check**, check Claude Code and Codex in one click (keys, base URLs, proxies and connectivity) and get a report in about 30 seconds. It only reads and never changes your configuration. Windows and macOS; needs the free sign-in and uses no cloud credit.
@@ -128,9 +139,6 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 - **One-Click AI Tool Upgrade & Tuning Fixes**: One story for Claude Code's context window (200K after install, 1M if you turn it on when optimizing Claude Code in **Toolkit**). Your own settings such as `auto=false` are kept, tools that aren't installed show "Not detected", Google Antigravity's data in `~/.gemini` is no longer taken for Gemini CLI, and a run that didn't really finish no longer shows success.
 - **Installer & Install Script Fixes**: On Windows the installer now ships Microsoft's signed VC++ runtime with the app (fresh Windows 11 machines start AgentDo after install), waits for a running AgentDo to exit and checks the installed version. macOS needs macOS 11 or later (Apple silicon and Intel). `mac.sh` and `win.ps1` stop with an error when the release manifest can't be read, and install only downloads that match the manifest's SHA-256.
 - **Privacy Wording**: [`SIGNING_POLICY.md`](SIGNING_POLICY.md) now says what AgentDo does collect: encrypted product diagnostics are on by default and can be switched off in Settings, and messages sent to the built-in cloud assistant are stored with keys and passwords stripped, for up to 90 days. Details: <https://ad9.ai/en/privacy>.
-
-<details>
-<summary><strong>Previous Releases: v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.12.0`
 
