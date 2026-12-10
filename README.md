@@ -121,6 +121,17 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.13.2`
+
+- **Installs Ride Out Slow Links**: Tool installs have no fixed time limit any more. A slow connection only makes them take longer: an install stops only after 2 minutes with no output and no download activity, or after 15 minutes in all, and shows its progress every 10 seconds. Installs respect an npm registry you set yourself.
+- **Failed Installs & Upgrades Are Undone**: When an install fails or is stopped, half-written files are removed and the previous version keeps working; an install cut short by a crash or by quitting is undone before the next one. `claude update`, `npm install -g` and `uv tool upgrade` run for 15 minutes at most, and a stopped global upgrade puts the previous version and its commands back.
+- **Windows Line Endings Kept**: Config files saved with CRLF line endings (Codex `config.toml`, Claude Code `settings.json`, `~/.claude.json` and more) stay CRLF after AgentDo changes them.
+- **Your Relay, Your Settings**: The Toolkit card of a tool that install left on your own relay says "Your API Settings Kept". Without a paid plan, on your own relay or in partner mode, the account panel, sidebar and sign-in window show no AgentDo quota, plan, order or recovery-code sections.
+- **Other Fixes**: A sign-in that did not reach the desktop service is reported, and the install or preset you started goes ahead after you sign in again, instead of showing a success that never happened. A busy tuning run is named in chat, and a tool is free for the next run as soon as its upgrade and tuning ends. Known issues are listed in the [v0.13.2 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.13.2).
+
+<details>
+<summary><strong>Previous Releases: v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.13.1`
 
 - **Install Keeps Your Own Relay Settings**: When a tool already points at your own relay (Claude Code, Codex, OpenCode, the Claude extension for VS Code, Zed and more), install and upgrade keep your address, key and model, and only fill in tuning that is missing. Your own "use built-in free model" setting in Trae is kept too. Permission lists (allow / deny / ask) and `NO_PROXY` are merged: AgentDo only adds what is missing.
@@ -128,9 +139,6 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 - **Tuning & Network Repair Leave Your Relay Alone**: For Codex and Claude Code on your own relay, one-click tuning no longer changes the context window (no 1M), reasoning effort or model. For users without a paid plan, network repair lists leftover CC Switch / Magpie settings instead of pointing them at the AgentDo gateway, and does not probe the AgentDo cloud.
 - **No AgentDo Sales Pitch on Your Relay**: When you use your own relay (or partner mode), the app, tray, help and knowledge base show no AgentDo prices, plans or upgrade buttons; paid users can still renew and upgrade. In partner mode, help articles and answers show your relay's address and key, drop AgentDo sign-up and price lines, and keep download and install commands working.
 - **Other Fixes**: After you sign in, the install, preset, tuning run or question you started goes ahead without a second sign-in prompt. The app retries the desktop service at startup after 1, 3 and 10 seconds, and the main window tells you when your own key must be entered again. One tuning run per tool at a time, and a step that found no tool or couldn't write a config shows as failed, not "done". Known issues are listed in the [v0.13.1 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.13.1).
-
-<details>
-<summary><strong>Previous Releases: v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.13.0`
 
