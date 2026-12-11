@@ -121,14 +121,19 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.13.4`
+
+- **Security Update**: The local AgentDo window server now only answers requests addressed to 127.0.0.1 / localhost, so a malicious web page can no longer use DNS rebinding to reach it. Recommended update for everyone.
+- **Open Windows Reconnect**: After you upgrade or restart AgentDo, windows that were already open reconnect by themselves. Known issues are listed in the [v0.13.4 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.13.4).
+
+<details>
+<summary><strong>Previous Releases: v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.13.3`
 
 - **No AgentDo Quota on Your Relay**: On your own relay or in partner mode without a paid plan, the home screen's account card, the tray popup, the sidebar and the sign-in messages no longer show the AgentDo cloud quota, plan, "Free" badge or days left. Paid users see everything as before.
 - **Local Proxy Check Fixed**: A running CC Switch / Magpie is no longer reported as a "leftover dead proxy" with a cleanup offer. You get a warning only when a tool's config points at a local proxy that isn't running, and it clears once you start that proxy and return to the AgentDo window. AgentDo leaves CC Switch / Magpie as they are.
 - **Messages Say What Really Happened**: Check, fix, migrate and import results, chat answers and cards no longer claim a cleanup, repair or import that didn't happen. If the desktop service can't be reached, you get an error instead of a made-up result. Known issues are listed in the [v0.13.3 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.13.3).
-
-<details>
-<summary><strong>Previous Releases: v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.13.2`
 
