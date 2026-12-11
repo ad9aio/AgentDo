@@ -121,6 +121,15 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.13.3`
+
+- **No AgentDo Quota on Your Relay**: On your own relay or in partner mode without a paid plan, the home screen's account card, the tray popup, the sidebar and the sign-in messages no longer show the AgentDo cloud quota, plan, "Free" badge or days left. Paid users see everything as before.
+- **Local Proxy Check Fixed**: A running CC Switch / Magpie is no longer reported as a "leftover dead proxy" with a cleanup offer. You get a warning only when a tool's config points at a local proxy that isn't running, and it clears once you start that proxy and return to the AgentDo window. AgentDo leaves CC Switch / Magpie as they are.
+- **Messages Say What Really Happened**: Check, fix, migrate and import results, chat answers and cards no longer claim a cleanup, repair or import that didn't happen. If the desktop service can't be reached, you get an error instead of a made-up result. Known issues are listed in the [v0.13.3 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.13.3).
+
+<details>
+<summary><strong>Previous Releases: v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.13.2`
 
 - **Installs Ride Out Slow Links**: Tool installs have no fixed time limit any more. A slow connection only makes them take longer: an install stops only after 2 minutes with no output and no download activity, or after 15 minutes in all, and shows its progress every 10 seconds. Installs respect an npm registry you set yourself.
@@ -128,9 +137,6 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 - **Windows Line Endings Kept**: Config files saved with CRLF line endings (Codex `config.toml`, Claude Code `settings.json`, `~/.claude.json` and more) stay CRLF after AgentDo changes them.
 - **Your Relay, Your Settings**: The Toolkit card of a tool that install left on your own relay says "Your API Settings Kept". Without a paid plan, on your own relay or in partner mode, the account panel, sidebar and sign-in window show no AgentDo quota, plan, order or recovery-code sections.
 - **Other Fixes**: A sign-in that did not reach the desktop service is reported, and the install or preset you started goes ahead after you sign in again, instead of showing a success that never happened. A busy tuning run is named in chat, and a tool is free for the next run as soon as its upgrade and tuning ends. Known issues are listed in the [v0.13.2 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.13.2).
-
-<details>
-<summary><strong>Previous Releases: v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.13.1`
 
