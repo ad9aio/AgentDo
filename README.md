@@ -57,7 +57,7 @@
 
 ### 🪟 Windows 10 / 11 (x64)
 
-- **Direct Installer (`.exe`, ~5 MB)**: [**Download Latest `.exe`**](https://github.com/ad9aio/AgentDo/releases/latest)
+- **Direct Installer (`.exe`, ~6 MB)**: [**Download Latest `.exe`**](https://github.com/ad9aio/AgentDo/releases/latest)
 - **One-Line PowerShell** (SHA-256 verified, silent install):
   ```powershell
   irm https://ad9.io/win | iex
@@ -121,13 +121,20 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.14.0`
+
+- **AgentDo Can Now Look at This Computer and, With Your Confirmation, Change Settings for You**: When you ask about your setup, the AI assistant finds installed programs and AI tool settings by itself, reads config files outside the protected areas and runs diagnostics (tool versions, npm and git settings, port and connection checks). No screenshots needed. Personal folders (Documents, Desktop, Downloads…) are read only after you allow it on a card.
+- **You Confirm Every Change**: Before anything changes, a confirm card shows exactly what will run, or the exact diff of the file it will edit, and nothing runs until you click Allow. Most changes can be undone from the result card. Two switches in **Settings → AI assistant permissions** turn looking and proposing changes on or off.
+- **Never Read**: Passwords and credentials (SSH keys, keychains, credential files), browser data, chat apps, crypto wallets, AI chat history, shell history and system folders. What the AI reads is sent to AgentDo's cloud AI model service to answer you; file contents are not stored in your chat history.
+- **Other Fixes**: 0.13.x fixes shipping for the first time: the operation progress stream refuses unknown operations, and Windows 10 is no longer reported as Windows 11. Known issues are listed in the [v0.14.0 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.0).
+
+<details>
+<summary><strong>Previous Releases: v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.13.4`
 
 - **Security Update**: The local AgentDo window server now only answers requests addressed to 127.0.0.1 / localhost, so a malicious web page can no longer use DNS rebinding to reach it. Recommended update for everyone.
 - **Open Windows Reconnect**: After you upgrade or restart AgentDo, windows that were already open reconnect by themselves. Known issues are listed in the [v0.13.4 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.13.4).
-
-<details>
-<summary><strong>Previous Releases: v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.13.3`
 
