@@ -121,15 +121,22 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.14.1`
+
+- **A Guided First Start**: The first time you open AgentDo, it asks where you bought Claude. Pick your API provider and AgentDo walks you through three steps: install Claude Code (or Codex / Claude Desktop) in one click, paste your key and test the connection on the spot, then open a terminal in one click and start typing. Once you pick a third-party API provider, AgentDo stops showing its own plans and prices.
+- **Clear Key Checks**: Chinese / Cyrillic / full-width characters, spaces or line breaks inside the key, or a key that is too short are named on the spot, and the wrong key is not saved.
+- **Claude Desktop in a Few Guided Steps**: The wizard shows you where to turn on Developer Mode and configure third-party inference in Claude Desktop, with the gateway address ready to copy. Nothing is written to the registry, on Windows or macOS.
+- **Other Improvements**: Saving the key connects Claude Code or Codex, the terminal opens in an `ai-workspace` folder, a clearer sign-in prompt, a "Set it up with AgentDo" button when no tool has a key yet, plain-language catalog cards and health checks, and Codex now defaults to `gpt-6.2-sol` (the old default model was retired). Known issues are listed in the [v0.14.1 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.1).
+
+<details>
+<summary><strong>Previous Releases: v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.0`
 
 - **AgentDo Can Now Look at This Computer and, With Your Confirmation, Change Settings for You**: When you ask about your setup, the AI assistant finds installed programs and AI tool settings by itself, reads config files outside the protected areas and runs diagnostics (tool versions, npm and git settings, port and connection checks). No screenshots needed. Personal folders (Documents, Desktop, Downloads…) are read only after you allow it on a card.
 - **You Confirm Every Change**: Before anything changes, a confirm card shows exactly what will run, or the exact diff of the file it will edit, and nothing runs until you click Allow. Most changes can be undone from the result card. Two switches in **Settings → AI assistant permissions** turn looking and proposing changes on or off.
 - **Never Read**: Passwords and credentials (SSH keys, keychains, credential files), browser data, chat apps, crypto wallets, AI chat history, shell history and system folders. What the AI reads is sent to AgentDo's cloud AI model service to answer you; file contents are not stored in your chat history.
 - **Other Fixes**: 0.13.x fixes shipping for the first time: the operation progress stream refuses unknown operations, and Windows 10 is no longer reported as Windows 11. Known issues are listed in the [v0.14.0 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.0).
-
-<details>
-<summary><strong>Previous Releases: v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.13.4`
 
