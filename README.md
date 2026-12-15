@@ -121,15 +121,21 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.14.3`
+
+- **Install Progress You Can See**: When you click Install, the page scrolls to the progress area, the card shows a spinner and the elapsed time, and a first install (which downloads a runtime and can take 5–10 minutes) tells you so after about 20 seconds. The finished screen names the app and the time it took.
+- **Honest App Availability on macOS**: Apps and presets that only work on Windows are marked "Windows only" with no Install button, apps that AgentDo cannot install on macOS yet point you to their website, and Windows-only guides carry a "Windows steps" label.
+- **Other Improvements**: Safari no longer offers to save your API key as a password, macOS shortcuts and tray text read as macOS, and a partly installed VS Code extension says how to finish. Known issues are listed in the [v0.14.3 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.3).
+
+<details>
+<summary><strong>Previous Releases: v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.2`
 
 - **One-Click Setup on a New Mac**: On a Mac without Node.js, AgentDo downloads the official Node.js, verifies it and keeps it in its own folder, then installs Claude Code or Codex. Opened from the Dock or Finder, it still finds Node.js and tools from Homebrew or nvm, and a failed install now says why. Settings has a new "Set up again" entry.
 - **Tools Run in Any New Terminal**: Claude Code and Codex installed from AgentDo run as `claude` and `codex` in any new terminal. AgentDo adds its command folder at the end of your user PATH (`~/.zprofile` on macOS, your user Path on Windows), so your own Node.js and tools still come first.
 - **Local Features Without Signing In**: Installing tools, applying presets and the connection check no longer need a sign-in; only account features such as the AI assistant chat and report export do.
 - **Other Improvements**: The interface says "computer" instead of "PC". Known issues are listed in the [v0.14.2 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.2).
-
-<details>
-<summary><strong>Previous Releases: v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.14.1`
 
