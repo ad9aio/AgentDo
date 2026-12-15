@@ -121,15 +121,22 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.14.2`
+
+- **One-Click Setup on a New Mac**: On a Mac without Node.js, AgentDo downloads the official Node.js, verifies it and keeps it in its own folder, then installs Claude Code or Codex. Opened from the Dock or Finder, it still finds Node.js and tools from Homebrew or nvm, and a failed install now says why. Settings has a new "Set up again" entry.
+- **Tools Run in Any New Terminal**: Claude Code and Codex installed from AgentDo run as `claude` and `codex` in any new terminal. AgentDo adds its command folder at the end of your user PATH (`~/.zprofile` on macOS, your user Path on Windows), so your own Node.js and tools still come first.
+- **Local Features Without Signing In**: Installing tools, applying presets and the connection check no longer need a sign-in; only account features such as the AI assistant chat and report export do.
+- **Other Improvements**: The interface says "computer" instead of "PC". Known issues are listed in the [v0.14.2 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.2).
+
+<details>
+<summary><strong>Previous Releases: v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.1`
 
 - **A Guided First Start**: The first time you open AgentDo, it asks where you bought Claude. Pick your API provider and AgentDo walks you through three steps: install Claude Code (or Codex / Claude Desktop) in one click, paste your key and test the connection on the spot, then open a terminal in one click and start typing. Once you pick a third-party API provider, AgentDo stops showing its own plans and prices.
 - **Clear Key Checks**: Chinese / Cyrillic / full-width characters, spaces or line breaks inside the key, or a key that is too short are named on the spot, and the wrong key is not saved.
 - **Claude Desktop in a Few Guided Steps**: The wizard shows you where to turn on Developer Mode and configure third-party inference in Claude Desktop, with the gateway address ready to copy. Nothing is written to the registry, on Windows or macOS.
 - **Other Improvements**: Saving the key connects Claude Code or Codex, the terminal opens in an `ai-workspace` folder, a clearer sign-in prompt, a "Set it up with AgentDo" button when no tool has a key yet, plain-language catalog cards and health checks, and Codex now defaults to `gpt-6.2-sol` (the old default model was retired). Known issues are listed in the [v0.14.1 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.1).
-
-<details>
-<summary><strong>Previous Releases: v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.14.0`
 
