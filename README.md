@@ -121,14 +121,20 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.14.4`
+
+- **Faster Package Downloads**: Before an install, AgentDo checks whether npmjs.org or npmmirror answers faster and uses that one (an npm registry you set yourself is kept), so installs on networks in mainland China are much faster. Right after an install, the tools card shows the tool as installed.
+- **No Git Check on macOS**: The Git runtime (Mingit) step now runs on Windows only, so a Mac without the developer tools no longer sees a system install prompt during an install.
+- **Sign-in Pages in Your Language**: The browser page after a sign-in follows AgentDo's language, partner-site sign-in opens faster, and "Set up again" in Settings offers the connect-your-account button. Known issues are listed in the [v0.14.4 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.4).
+
+<details>
+<summary><strong>Previous Releases: v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.3`
 
 - **Install Progress You Can See**: When you click Install, the page scrolls to the progress area, the card shows a spinner and the elapsed time, and a first install (which downloads a runtime and can take 5–10 minutes) tells you so after about 20 seconds. The finished screen names the app and the time it took.
 - **Honest App Availability on macOS**: Apps and presets that only work on Windows are marked "Windows only" with no Install button, apps that AgentDo cannot install on macOS yet point you to their website, and Windows-only guides carry a "Windows steps" label.
 - **Other Improvements**: Safari no longer offers to save your API key as a password, macOS shortcuts and tray text read as macOS, and a partly installed VS Code extension says how to finish. Known issues are listed in the [v0.14.3 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.3).
-
-<details>
-<summary><strong>Previous Releases: v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.14.2`
 

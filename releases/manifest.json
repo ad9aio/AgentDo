@@ -1,11 +1,11 @@
 {
   "product": "AgentDo",
-  "version": "0.14.3",
+  "version": "0.14.4",
   "platform": "windows-x64",
-  "filename": "AgentDo-0.14.3-windows-x64-setup.exe",
-  "size_bytes": 6288290,
-  "download_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.3/AgentDo-0.14.3-windows-x64-setup.exe",
+  "filename": "AgentDo-0.14.4-windows-x64-setup.exe",
+  "size_bytes": 6293555,
+  "download_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.4/AgentDo-0.14.4-windows-x64-setup.exe",
   "cdn_redirect_url": "https://dl.ad9.io/windows/AgentDo-Setup-latest.exe",
-  "github_release_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.3/AgentDo-0.14.3-windows-x64-setup.exe",
-  "sha256": "0a2f2b0b2a77658aa5684a3bcc54412a858a2089d39f50aecd838aeae090da78"
+  "github_release_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.4/AgentDo-0.14.4-windows-x64-setup.exe",
+  "sha256": "865d2d42468fae04340c7dfebb3a51cd86c2d38e5aa0c0352b4bfaccb426cd61"
 }
