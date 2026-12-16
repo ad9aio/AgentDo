@@ -121,13 +121,17 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.14.7`
+
+- **Signing Out Means It**: After you sign out in AgentDo, the next sign-in shows the sign-in page again and asks for your account, also when you sign in with a partner account. If you have not signed out, Sign in completes directly as before. Known issues are listed in the [v0.14.7 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.7).
+
+<details>
+<summary><strong>Previous Releases: v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.6`
 
 - **macOS Updates Take Effect at Once**: Installing a new version from the dmg while AgentDo is running now gives you the new version when you open it; the older one still running in the background is closed first, so no restart or log-out is needed.
 - **OpenClaw Checks Node.js First**: OpenClaw now needs Node.js 24.16 or newer. On Windows an older Node.js is reported at once, before any download, with what to do; on macOS AgentDo downloads a current Node.js LTS into its own folder. Known issues are listed in the [v0.14.6 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.6).
-
-<details>
-<summary><strong>Previous Releases: v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.14.5`
 
