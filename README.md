@@ -121,12 +121,16 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.14.8`
+
+- **Re-sync Really Connects**: "Re-sync to All Installed Apps" now writes the AI connection settings into the installed tools (API address, key and the matching model settings; no reinstall), with a snapshot before each change. The message counts only the apps really connected and lists any that failed. Known issues are listed in the [v0.14.8 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.8).
+
+<details>
+<summary><strong>Previous Releases: v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.7`
 
 - **Signing Out Means It**: After you sign out in AgentDo, the next sign-in shows the sign-in page again and asks for your account, also when you sign in with a partner account. If you have not signed out, Sign in completes directly as before. Known issues are listed in the [v0.14.7 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.7).
-
-<details>
-<summary><strong>Previous Releases: v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.14.6`
 
