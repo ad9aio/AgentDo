@@ -121,12 +121,16 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.14.9`
+
+- **Honest Connection Status**: Saving your own API or activating a plan no longer marks every installed app as connected; an app shows as connected only after AgentDo has written its settings, and Undo restores the earlier status. On macOS and Linux, AgentDo no longer writes the Windows-only Git Bash path into Claude Code and OpenCode settings. Known issues are listed in the [v0.14.9 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.9).
+
+<details>
+<summary><strong>Previous Releases: v0.14.8, v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.8`
 
 - **Re-sync Really Connects**: "Re-sync to All Installed Apps" now writes the AI connection settings into the installed tools (API address, key and the matching model settings; no reinstall), with a snapshot before each change. The message counts only the apps really connected and lists any that failed. Known issues are listed in the [v0.14.8 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.8).
-
-<details>
-<summary><strong>Previous Releases: v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.14.7`
 
