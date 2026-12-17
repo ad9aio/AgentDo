@@ -121,12 +121,16 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.14.11`
+
+- **No restart after Node.js on Windows**: After AgentDo installs Node.js with winget, or you install it yourself while AgentDo is open, tools that need npm, such as Claude Code and Codex, now install without restarting AgentDo; if Node.js still cannot be found, the message says why. Claude Desktop set up by AgentDo can now fetch web pages. Known issues are listed in the [v0.14.11 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.11).
+
+<details>
+<summary><strong>Previous Releases: v0.14.10, v0.14.9, v0.14.8, v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.10`
 
 - **Reopen on Mac**: On a Mac without a Chromium-based browser, clicking AgentDo again now opens its page in your default browser instead of doing nothing. On Windows, the tray popup's tool count now matches the names it lists, and Settings → About shows the version you are running. Known issues are listed in the [v0.14.10 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.10).
-
-<details>
-<summary><strong>Previous Releases: v0.14.9, v0.14.8, v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.14.9`
 
