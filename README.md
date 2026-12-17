@@ -36,9 +36,9 @@
 
 ---
 
-## ⚡ 30-Second Quick Install (Free Forever Core · SHA-256 Verified)
+## ⚡ 30-Second Quick Install (Free Local Core · SHA-256 Verified)
 
-> **Free Forever Local Core (`$0`)**: Install & manage all 22 AI apps, use your official subscriptions or own API keys (BYOK), read all 96 offline guides, and preview your local AI Usage Report. Free 1-click sign-in (Google or Email code) unlocks **$5/day free built-in AI assistant quota for 7 days**, 1-click installs/optimizer, and unlimited HD PNG/PDF report exports.
+> **Free Local Core (`$0`)**: Install & manage all 22 AI apps, use your official subscriptions or own API keys (BYOK), read all 96 offline guides, and preview your local AI Usage Report. Free 1-click sign-in (Google or Email code) unlocks **$5/day free built-in AI assistant quota for 7 days**, 1-click installs/optimizer, and unlimited HD PNG/PDF report exports.
 
 <table>
 <tr>
@@ -49,7 +49,7 @@
 - **Direct Disk Image (`.dmg`)**: [**Download Latest `.dmg`**](https://github.com/ad9aio/AgentDo/releases/latest)
 - **One-Line Terminal** (SHA-256 verified, installs `/Applications/AgentDo.app`):
   ```sh
-  curl -fsSL https://ad9.io/mac | sh
+  curl -fsSL https://ad9.ai/mac | sh
   ```
 
 </td>
@@ -60,7 +60,7 @@
 - **Direct Installer (`.exe`, ~6 MB)**: [**Download Latest `.exe`**](https://github.com/ad9aio/AgentDo/releases/latest)
 - **One-Line PowerShell** (SHA-256 verified, silent install):
   ```powershell
-  irm https://ad9.io/win | iex
+  irm https://ad9.ai/win | iex
   ```
 
 </td>
@@ -111,8 +111,8 @@ Not only for software engineers — built for **students** (100-page PDF & thesi
 
 ---
 
-### 5. Free Forever with Official Subscriptions / BYOK + Optional Universal Quota
-Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys forever at `$0`. If you prefer one daily-reset universal balance across all 22 tools without juggling 4 separate subscriptions, optional paid plans (`api.ad9.io`) auto-bind every installed tool in 3 seconds.
+### 5. Free with Official Subscriptions / BYOK + Optional Universal Quota
+Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys at `$0`. If you prefer one daily-reset universal balance across all 22 tools without juggling 4 separate subscriptions, optional paid plans (`api.ad9.io`) auto-bind every installed tool in 3 seconds.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/shots/paid-key-en-dark.png" />
@@ -121,12 +121,16 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys for
 
 ---
 
+## 🆕 What's New in `v0.14.12`
+
+- **Better help after a failed install**: "Ask AgentDo to debug" now tells AgentDo which app failed and what kind of error it was (only a fixed category, never paths, keys or error text). On Windows, 9 apps AgentDo cannot install by itself yet now show "Manual install" instead of an Install button that never finished. Install commands now use ad9.ai: `irm https://ad9.ai/win | iex` and `curl -fsSL https://ad9.ai/mac | sh`. Known issues are listed in the [v0.14.12 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.12).
+
+<details>
+<summary><strong>Previous Releases: v0.14.11, v0.14.10, v0.14.9, v0.14.8, v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.11`
 
 - **No restart after Node.js on Windows**: After AgentDo installs Node.js with winget, or you install it yourself while AgentDo is open, tools that need npm, such as Claude Code and Codex, now install without restarting AgentDo; if Node.js still cannot be found, the message says why. Claude Desktop set up by AgentDo can now fetch web pages. Known issues are listed in the [v0.14.11 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.11).
-
-<details>
-<summary><strong>Previous Releases: v0.14.10, v0.14.9, v0.14.8, v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.14.10`
 

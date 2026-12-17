@@ -21,5 +21,5 @@ Free code signing on Windows is provided by [SignPath.io](https://signpath.io/),
 macOS builds (`AgentDo-<version>-macos-universal.tar.gz`) are distributed transparently with published SHA-256 checksums via our open-source POSIX installer script:
 
 ```sh
-curl -fsSL https://ad9.io/mac | sh
+curl -fsSL https://ad9.ai/mac | sh
 ```

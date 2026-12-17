@@ -1,11 +1,11 @@
 #!/bin/sh
-# AgentDo (ad9.io) macOS Universal Installer - Pure 7-bit ASCII POSIX /bin/sh
-# Usage: curl -fsSL https://ad9.io/mac | sh
+# AgentDo (ad9.ai) macOS Universal Installer - Pure 7-bit ASCII POSIX /bin/sh
+# Usage: curl -fsSL https://ad9.ai/mac | sh
 # Optional overrides: AD9_BASE_URL, AD9_NO_OPEN=1, AD9_INSTALL_LAUNCHAGENT=1
 
 set -eu
 
-BASE_URL="${AD9_BASE_URL:-https://ad9.io}"
+BASE_URL="${AD9_BASE_URL:-https://ad9.ai}"
 BASE_URL="${BASE_URL%/}"
 
 TMP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/ad9-mac-install.XXXXXX")"
@@ -40,7 +40,7 @@ fi
 
 # Mirrors of the same archive; every download must match the manifest's SHA-256.
 PORTAL_TARBALL_URL="${BASE_URL}/download/mac?artifact=tar.gz&source=local"
-FALLBACK_TARBALL_URL="https://ad9.io/download/mac?artifact=tar.gz&source=local"
+FALLBACK_TARBALL_URL="https://ad9.ai/download/mac?artifact=tar.gz&source=local"
 
 VERIFIED=0
 for URL in "$MANIFEST_TARBALL_URL" "$PORTAL_TARBALL_URL" "$FALLBACK_TARBALL_URL"; do

@@ -1,5 +1,5 @@
-# AgentDo (ad9.io) Windows Installer Script - Pure ASCII (No UTF-8 BOM)
-# Usage: irm https://ad9.io/win | iex
+# AgentDo (ad9.ai) Windows Installer Script - Pure ASCII (No UTF-8 BOM)
+# Usage: irm https://ad9.ai/win | iex
 # Override for local E2E: $env:AD9_BASE_URL = "http://127.0.0.1:8080"; irm "$env:AD9_BASE_URL/win" | iex
 
 $ErrorActionPreference = "Stop"
@@ -13,7 +13,7 @@ try {
 $BaseUrl = if ($env:AD9_BASE_URL -and $env:AD9_BASE_URL.Trim().Length -gt 0) {
     $env:AD9_BASE_URL.TrimEnd("/")
 } else {
-    "https://ad9.io"
+    "https://ad9.ai"
 }
 
 $InstallRoot = Join-Path $env:LOCALAPPDATA "AD9"
@@ -27,10 +27,10 @@ New-Item -ItemType Directory -Force -Path $AppDir | Out-Null
 Write-Host "[AgentDo] Base URL: $BaseUrl" -ForegroundColor Cyan
 
 $ManifestUrl = "$BaseUrl/download/windows/manifest.json"
-$PortalFallbackUrl = "https://ad9.io/download/windows"
+$PortalFallbackUrl = "https://ad9.ai/download/windows"
 $PrimaryPortalUrl = "$BaseUrl/download/windows"
 $PrimaryLocalUrl = "$BaseUrl/download/windows?source=local"
-$PortalLocalFallbackUrl = "https://ad9.io/download/windows?source=local"
+$PortalLocalFallbackUrl = "https://ad9.ai/download/windows?source=local"
 $ExpectedSha256 = $null
 $GithubReleaseUrl = $null
 $ManifestDownloadUrl = $null
