@@ -121,12 +121,16 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys at 
 
 ---
 
+## 🆕 What's New in `v0.14.14`
+
+- **The assistant does more, and asks first**: it can now also update supported tools installed with winget or Homebrew and install more of them, always showing the full command before you agree. It asks before it sees the file names in a personal or cloud folder, and reading a file is still a separate question. A setup that did not finish is no longer reported as synced. Known issues are listed in the [v0.14.14 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.14).
+
+<details>
+<summary><strong>Previous Releases: v0.14.13, v0.14.12, v0.14.11, v0.14.10, v0.14.9, v0.14.8, v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.13`
 
 - **Windows installs through winget no longer hang**: the run panel points to the Windows prompt in the taskbar, Cancel stops the install, and AgentDo stops by itself after 10 minutes without progress. When winget cannot find an app, AgentDo now says the install failed instead of reporting success. Claude Desktop settings in the registry that are not text are left alone, and the built-in guides use ad9.ai addresses. Known issues are listed in the [v0.14.13 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.13).
-
-<details>
-<summary><strong>Previous Releases: v0.14.12, v0.14.11, v0.14.10, v0.14.9, v0.14.8, v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.14.12`
 
