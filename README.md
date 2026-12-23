@@ -121,12 +121,16 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys at 
 
 ---
 
+## 🆕 What's New in `v0.14.13`
+
+- **Windows installs through winget no longer hang**: the run panel points to the Windows prompt in the taskbar, Cancel stops the install, and AgentDo stops by itself after 10 minutes without progress. When winget cannot find an app, AgentDo now says the install failed instead of reporting success. Claude Desktop settings in the registry that are not text are left alone, and the built-in guides use ad9.ai addresses. Known issues are listed in the [v0.14.13 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.13).
+
+<details>
+<summary><strong>Previous Releases: v0.14.12, v0.14.11, v0.14.10, v0.14.9, v0.14.8, v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.12`
 
 - **Better help after a failed install**: "Ask AgentDo to debug" now tells AgentDo which app failed and what kind of error it was (only a fixed category, never paths, keys or error text). On Windows, 9 apps AgentDo cannot install by itself yet now show "Manual install" instead of an Install button that never finished. Install commands now use ad9.ai: `irm https://ad9.ai/win | iex` and `curl -fsSL https://ad9.ai/mac | sh`. Known issues are listed in the [v0.14.12 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.12).
-
-<details>
-<summary><strong>Previous Releases: v0.14.11, v0.14.10, v0.14.9, v0.14.8, v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.14.11`
 
