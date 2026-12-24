@@ -1,22 +1,22 @@
 {
   "product": "AgentDo",
-  "version": "0.14.15",
+  "version": "0.14.16",
   "platform": "macos-universal",
   "architectures": [
     "arm64",
     "x86_64"
   ],
   "status": "live",
-  "filename": "AgentDo-0.14.15-macos-universal.dmg",
-  "tarball_filename": "AgentDo-0.14.15-macos-universal.tar.gz",
-  "size_bytes": 14273983,
-  "tarball_size_bytes": 13997856,
-  "download_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.15/AgentDo-0.14.15-macos-universal.dmg",
-  "tarball_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.15/AgentDo-0.14.15-macos-universal.tar.gz",
+  "filename": "AgentDo-0.14.16-macos-universal.dmg",
+  "tarball_filename": "AgentDo-0.14.16-macos-universal.tar.gz",
+  "size_bytes": 14611917,
+  "tarball_size_bytes": 14333026,
+  "download_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.16/AgentDo-0.14.16-macos-universal.dmg",
+  "tarball_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.16/AgentDo-0.14.16-macos-universal.tar.gz",
   "cdn_redirect_url": "https://dl.ad9.io/macos/AgentDo-macOS-universal.dmg",
-  "github_release_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.15/AgentDo-0.14.15-macos-universal.dmg",
+  "github_release_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.16/AgentDo-0.14.16-macos-universal.dmg",
   "github_url": "https://github.com/ad9aio/AgentDo",
   "cli_install": "curl -fsSL https://ad9.io/mac | sh",
-  "sha256": "f7c0fe4b70d388226a0b6b7b62568c6f9f72e836e35ab1eaa23aba6776cae1b1",
-  "tarball_sha256": "3bceb9e8610f30d20a5e05221756a5c602b5d5e2b3ae6a57a2aa89903f4fd5c6"
+  "sha256": "94871c5f1a74b2675844b70bf0b711d379e3a68bb2cf5df1c5e55e2e76cc9204",
+  "tarball_sha256": "e6c926296ec4f2b015879b497ecc7e4afacd0ea8ac9400222804561a944fc10b"
 }
