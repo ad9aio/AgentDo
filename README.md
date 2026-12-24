@@ -83,16 +83,15 @@ Claude Code、Codex 装不上、连不上？AgentDo 帮你搞定。点一下就�
 
 Claude Code или Codex не ставится? Нет связи? AgentDo поможет: установка в один клик, помощь, если нет связи, и копия настроек перед каждой правкой. Бесплатно, без входа, работает с вашим ключом API. Загрузка и гайды: [ad9.ai/ru](https://ad9.ai/ru/)
 
-## What’s new in 0.14.16
+## What’s new in 0.14.17
 
-- The connection check works for any provider and says in plain words what is wrong.
-- You can ask the cloud assistant a few questions before you sign in.
-- "Remove my key" takes the key out of all your tools, not only out of AgentDo.
-- If Claude Code or Codex still points at a CC Switch or Magpie that no longer runs, one click takes that address out, and one click undoes it.
-- OpenClaw now starts after AgentDo has installed it, and no longer needs Docker.
-- The texts of the whole app are easier to read.
+- The connection check finds a Codex key that is kept in Codex's own `.env` file.
+- The window stays usable while a tool is being installed.
+- The texts shown while a tool is installed are now also in Traditional Chinese, Japanese and Korean.
+- Connecting OpenCode or Zed leaves the prompt and permissions of your own agents alone.
+- "Set Up Again" repairs OpenClaw settings that an older AgentDo wrote.
 
-Known issues are listed in the [release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.16).
+Known issues are listed in the [release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.17).
 
 Earlier versions: [all releases](https://github.com/ad9aio/AgentDo/releases)
 
