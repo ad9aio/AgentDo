@@ -83,15 +83,14 @@ Claude Code、Codex 装不上、连不上？AgentDo 帮你搞定。点一下就�
 
 Claude Code или Codex не ставится? Нет связи? AgentDo поможет: установка в один клик, помощь, если нет связи, и копия настроек перед каждой правкой. Бесплатно, без входа, работает с вашим ключом API. Загрузка и гайды: [ad9.ai/ru](https://ad9.ai/ru/)
 
-## What’s new in 0.14.17
+## What’s new in 0.14.18
 
-- The connection check finds a Codex key that is kept in Codex's own `.env` file.
-- The window stays usable while a tool is being installed.
-- The texts shown while a tool is installed are now also in Traditional Chinese, Japanese and Korean.
-- Connecting OpenCode or Zed leaves the prompt and permissions of your own agents alone.
-- "Set Up Again" repairs OpenClaw settings that an older AgentDo wrote.
+- A new version shows up at the top of the window and installs with one click. Only a download that matches our signed update record is installed, and nothing happens without your click.
+- "Remove my key" puts Zed's settings back even if you changed them after connecting.
+- Tool descriptions and the check list are now also in Japanese, Korean and Traditional Chinese.
+- macOS: VS Code that was only dragged into Applications is found.
 
-Known issues are listed in the [release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.17).
+Known issues are listed in the [release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.18).
 
 Earlier versions: [all releases](https://github.com/ad9aio/AgentDo/releases)
 

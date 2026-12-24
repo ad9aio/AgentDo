@@ -1,3 +1,3 @@
-e40443a7f81554e526efb9ce5f8e6b64bb0e5b96072df9125e5b5e3872eedbfd  AgentDo-0.14.17-windows-x64-setup.exe
-d50a0cff7bbd1b933f0e967e5e44016bf460e9326d2a9ace74f4e60abbcb502d  AgentDo-0.14.17-macos-universal.dmg
-2616115f0a893aae6ee09e023ed9830327834e25c74d7b652d882dc0c87a7bc9  AgentDo-0.14.17-macos-universal.tar.gz
+6b8dae13284c6f82efffdea48f5aa637c61c1d444bd5bc4b84bfb67d26c5a9d5  AgentDo-0.14.18-windows-x64-setup.exe
+8043a8d9b591a44ffeafcec07de8cb282c2d33500f0017218991f70ad181c21a  AgentDo-0.14.18-macos-universal.dmg
+c4b660ec9878489105b064d15e97d9653eda207c340ca0abeb1659d1399faa09  AgentDo-0.14.18-macos-universal.tar.gz

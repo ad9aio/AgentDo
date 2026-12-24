@@ -1,11 +1,16 @@
 {
   "product": "AgentDo",
-  "version": "0.14.17",
+  "version": "0.14.18",
   "platform": "windows-x64",
-  "filename": "AgentDo-0.14.17-windows-x64-setup.exe",
-  "size_bytes": 6476738,
-  "download_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.17/AgentDo-0.14.17-windows-x64-setup.exe",
+  "filename": "AgentDo-0.14.18-windows-x64-setup.exe",
+  "size_bytes": 6577723,
+  "download_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.18/AgentDo-0.14.18-windows-x64-setup.exe",
   "cdn_redirect_url": "https://dl.ad9.io/windows/AgentDo-Setup-latest.exe",
-  "github_release_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.17/AgentDo-0.14.17-windows-x64-setup.exe",
-  "sha256": "e40443a7f81554e526efb9ce5f8e6b64bb0e5b96072df9125e5b5e3872eedbfd"
+  "github_release_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.18/AgentDo-0.14.18-windows-x64-setup.exe",
+  "sha256": "6b8dae13284c6f82efffdea48f5aa637c61c1d444bd5bc4b84bfb67d26c5a9d5",
+  "update": {
+    "key_id": "ad9-manifest-prod-2026-v1",
+    "payload_b64": "eyJmaWxlbmFtZSI6IkFnZW50RG8tMC4xNC4xOC13aW5kb3dzLXg2NC1zZXR1cC5leGUiLCJub3RlcyI6eyJlbiI6WyJOZXcgdmVyc2lvbnMgbm93IHNob3cgdXAgaW4gdGhlIHdpbmRvdyBhbmQgaW5zdGFsbCB3aXRoIG9uZSBjbGljay4iLCJSZW1vdmluZyB5b3VyIGtleSBwdXRzIFplZCdzIHNldHRpbmdzIGJhY2sgZXZlbiBpZiB5b3UgY2hhbmdlZCB0aGVtLiJdLCJqYSI6WyLmlrDjgZfjgYTjg5Djg7zjgrjjg6fjg7Pjga_jgqbjgqPjg7Pjg4njgqbjgavooajnpLrjgZXjgozjgIHjg6_jg7Pjgq_jg6rjg4Pjgq_jgafmm7TmlrDjgafjgY3jgb7jgZnjgIIiLCLjgq3jg7zjgpLliYrpmaTjgZnjgovjgajjgIHmjqXntprlvozjgavlpInmm7TjgZfjgZ8gWmVkIOOBruioreWumuOCguato-OBl-OBj-aIu-OCiuOBvuOBmeOAgiJdLCJrbyI6WyLsg4gg67KE7KCE7J20IOuCmOyYpOuptCDssL3sl5Ag67CU66GcIO2RnOyLnOuQmOqzoCDtgbTrpq0g7ZWcIOuyiOycvOuhnCDsl4XrjbDsnbTtirjrkKnri4jri6QuIiwi7YKk66W8IOyCreygnO2VmOuptCDsl7DqsrAg7ZuE7JeQIOuwlOq-vCBaZWQg7ISk7KCV64-EIOygnOuMgOuhnCDrkJjrj4zrpr3ri4jri6QuIl0sInJ1IjpbItCeINC90L7QstC-0Lkg0LLQtdGA0YHQuNC4INGB0L7QvtCx0YnQsNC10YIg0YHQsNC80L4g0L7QutC90L4sINGD0YHRgtCw0L3QvtCy0LrQsCDQsiDQvtC00LjQvSDQutC70LjQui4iLCLQn9GA0Lgg0YPQtNCw0LvQtdC90LjQuCDQutC70Y7Rh9CwINC90LDRgdGC0YDQvtC50LrQuCBaZWQg0LLQvtC30LLRgNCw0YnQsNGO0YLRgdGPLCDQtNCw0LbQtSDQtdGB0LvQuCDQstGLINC40YUg0LzQtdC90Y_Qu9C4LiJdLCJ6aCI6WyLmnInmlrDniYjmnKzml7bnqpflj6Pph4znm7TmjqXmj5DnpLrvvIzngrnkuIDkuIvlsLHog73mm7TmlrDjgIIiLCLnp7vpmaTlr4bpkqXml7bvvIxaZWQg6YeM5ZCO5p2l5pS56L-H55qE6K6-572u5Lmf6IO95q2j56Gu6L-Y5Y6f44CCIl0sInpoLVRXIjpbIuacieaWsOeJiOacrOaZguimlueql-acg-ebtOaOpeaPkOekuu-8jOaMieS4gOS4i-WwseiDveabtOaWsOOAgiIsIuenu-mZpOmHkemRsOaZgu-8jFplZCDoo6HlvozkvobmlLnpgY7nmoToqK3lrprkuZ_og73mraPnorrpgoTljp_jgIIiXX0sInBsYXRmb3JtIjoid2luZG93cy14NjQiLCJwcm9kdWN0IjoiQWdlbnREbyIsInB1cnBvc2UiOiJhZ2VudGRvLWFwcC11cGRhdGUtdjEiLCJzaGEyNTYiOiI2YjhkYWUxMzI4NGM2ZjgyZWZmZmRlYTQ4ZjVhYTYzN2M2MWMxZDQ0NGJkNWJjNGI4NGJmYjY3ZDI2YzVhOWQ1Iiwic2l6ZV9ieXRlcyI6NjU3NzcyMywidmVyc2lvbiI6IjAuMTQuMTgifQ",
+    "sig_hex": "5489b5b5a778a087bea67a825a55095d3ebbcb17b582d3a78663f0d2bb9f8e27dadb5ef373e65c5bc4c7a69a03799b65f88ca8f3315b51653423c2c514b9050e"
+  }
 }

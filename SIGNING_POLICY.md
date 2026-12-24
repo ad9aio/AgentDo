@@ -12,6 +12,10 @@ Get-FileHash .\AgentDo-<version>-windows-x64-setup.exe -Algorithm SHA256
 
 The install script (`irm https://ad9.ai/win | iex`) checks the download against the same checksum from the release manifest and installs nothing if it does not match.
 
+## Updates from Inside the App
+
+From 0.14.18 on, AgentDo can load and install a new version when you click "Update now". Each release comes with an update record (version, file name, size and SHA-256 checksum) signed with Ed25519; the public key is part of the app. A download that does not match the signed record is deleted and never started. The installers themselves are the same files as above.
+
 ## Setup Recipes
 
 The setup recipes inside the app are signed offline with Ed25519 and verified before they run. See [`SECURITY.md`](SECURITY.md).

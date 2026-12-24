@@ -1,22 +1,27 @@
 {
   "product": "AgentDo",
-  "version": "0.14.17",
+  "version": "0.14.18",
   "platform": "macos-universal",
   "architectures": [
     "arm64",
     "x86_64"
   ],
   "status": "live",
-  "filename": "AgentDo-0.14.17-macos-universal.dmg",
-  "tarball_filename": "AgentDo-0.14.17-macos-universal.tar.gz",
-  "size_bytes": 14672958,
-  "tarball_size_bytes": 14396551,
-  "download_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.17/AgentDo-0.14.17-macos-universal.dmg",
-  "tarball_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.17/AgentDo-0.14.17-macos-universal.tar.gz",
+  "filename": "AgentDo-0.14.18-macos-universal.dmg",
+  "tarball_filename": "AgentDo-0.14.18-macos-universal.tar.gz",
+  "size_bytes": 14934224,
+  "tarball_size_bytes": 14657798,
+  "download_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.18/AgentDo-0.14.18-macos-universal.dmg",
+  "tarball_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.18/AgentDo-0.14.18-macos-universal.tar.gz",
   "cdn_redirect_url": "https://dl.ad9.io/macos/AgentDo-macOS-universal.dmg",
-  "github_release_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.17/AgentDo-0.14.17-macos-universal.dmg",
+  "github_release_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.18/AgentDo-0.14.18-macos-universal.dmg",
   "github_url": "https://github.com/ad9aio/AgentDo",
   "cli_install": "curl -fsSL https://ad9.io/mac | sh",
-  "sha256": "d50a0cff7bbd1b933f0e967e5e44016bf460e9326d2a9ace74f4e60abbcb502d",
-  "tarball_sha256": "2616115f0a893aae6ee09e023ed9830327834e25c74d7b652d882dc0c87a7bc9"
+  "sha256": "8043a8d9b591a44ffeafcec07de8cb282c2d33500f0017218991f70ad181c21a",
+  "tarball_sha256": "c4b660ec9878489105b064d15e97d9653eda207c340ca0abeb1659d1399faa09",
+  "update": {
+    "key_id": "ad9-manifest-prod-2026-v1",
+    "payload_b64": "eyJmaWxlbmFtZSI6IkFnZW50RG8tMC4xNC4xOC1tYWNvcy11bml2ZXJzYWwudGFyLmd6Iiwibm90ZXMiOnsiZW4iOlsiTmV3IHZlcnNpb25zIG5vdyBzaG93IHVwIGluIHRoZSB3aW5kb3cgYW5kIGluc3RhbGwgd2l0aCBvbmUgY2xpY2suIiwiUmVtb3ZpbmcgeW91ciBrZXkgcHV0cyBaZWQncyBzZXR0aW5ncyBiYWNrIGV2ZW4gaWYgeW91IGNoYW5nZWQgdGhlbS4iXSwiamEiOlsi5paw44GX44GE44OQ44O844K444On44Oz44Gv44Km44Kj44Oz44OJ44Km44Gr6KGo56S644GV44KM44CB44Ov44Oz44Kv44Oq44OD44Kv44Gn5pu05paw44Gn44GN44G-44GZ44CCIiwi44Kt44O844KS5YmK6Zmk44GZ44KL44Go44CB5o6l57aa5b6M44Gr5aSJ5pu044GX44GfIFplZCDjga7oqK3lrprjgoLmraPjgZfjgY_miLvjgorjgb7jgZnjgIIiXSwia28iOlsi7IOIIOuyhOyghOydtCDrgpjsmKTrqbQg7LC97JeQIOuwlOuhnCDtkZzsi5zrkJjqs6Ag7YG066atIO2VnCDrsojsnLzroZwg7JeF642w7J207Yq465Cp64uI64ukLiIsIu2CpOulvCDsgq3soJztlZjrqbQg7Jew6rKwIO2bhOyXkCDrsJTqvrwgWmVkIOyEpOygleuPhCDsoJzrjIDroZwg65CY64-M66a964uI64ukLiJdLCJydSI6WyLQniDQvdC-0LLQvtC5INCy0LXRgNGB0LjQuCDRgdC-0L7QsdGJ0LDQtdGCINGB0LDQvNC-INC-0LrQvdC-LCDRg9GB0YLQsNC90L7QstC60LAg0LIg0L7QtNC40L0g0LrQu9C40LouIiwi0J_RgNC4INGD0LTQsNC70LXQvdC40Lgg0LrQu9GO0YfQsCDQvdCw0YHRgtGA0L7QudC60LggWmVkINCy0L7Qt9Cy0YDQsNGJ0LDRjtGC0YHRjywg0LTQsNC20LUg0LXRgdC70Lgg0LLRiyDQuNGFINC80LXQvdGP0LvQuC4iXSwiemgiOlsi5pyJ5paw54mI5pys5pe256qX5Y-j6YeM55u05o6l5o-Q56S677yM54K55LiA5LiL5bCx6IO95pu05paw44CCIiwi56e76Zmk5a-G6ZKl5pe277yMWmVkIOmHjOWQjuadpeaUuei_h-eahOiuvue9ruS5n-iDveato-ehrui_mOWOn-OAgiJdLCJ6aC1UVyI6WyLmnInmlrDniYjmnKzmmYLoppbnqpfmnIPnm7TmjqXmj5DnpLrvvIzmjInkuIDkuIvlsLHog73mm7TmlrDjgIIiLCLnp7vpmaTph5HpkbDmmYLvvIxaZWQg6KOh5b6M5L6G5pS56YGO55qE6Kit5a6a5Lmf6IO95q2j56K66YKE5Y6f44CCIl19LCJwbGF0Zm9ybSI6Im1hY29zLXVuaXZlcnNhbCIsInByb2R1Y3QiOiJBZ2VudERvIiwicHVycG9zZSI6ImFnZW50ZG8tYXBwLXVwZGF0ZS12MSIsInNoYTI1NiI6ImM0YjY2MGVjOTg3ODQ4OTEwNWIwNjRkMTVlOTdkOTY1M2VkYTIwN2MzNDBjYTBhYmViMTY1OWQxMzk5ZmFhMDkiLCJzaXplX2J5dGVzIjoxNDY1Nzc5OCwidmVyc2lvbiI6IjAuMTQuMTgifQ",
+    "sig_hex": "6b82d30f7515a992e6ab5cee14278d1d7754c836ae69018ee4298c515021cf233f24344919c7124a51ddcc1933749227cb6f18ae9de9c03faa0c785eb563920e"
+  }
 }
