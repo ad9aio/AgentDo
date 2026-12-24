@@ -2,12 +2,12 @@
   <img src="docs/shots/agentdo-icon.png" width="84" height="84" alt="AgentDo by AD9" />
   <h1>AgentDo <small>(by AD9)</small></h1>
   <p><strong>Free, Lightweight Rust Desktop AI Co-Pilot for Windows &amp; macOS Universal2</strong></p>
-  <p>1-Click Install, Quirk-Fix, Upgrade &amp; Full-Power Config Tuning for 22 AI Tools · 96 Offline Guides · Offline AI Usage Report Studio · 1-Second Rollback</p>
+  <p>Setup, Quirk-Fix, Upgrade &amp; Config Tuning for 22 AI Tools · 1-Click Install of 13 on Windows, 6 on macOS · 96 Offline Guides · Offline AI Usage Report Studio · 1-Second Rollback</p>
   <p>
     <sub>
-      🇨🇳 面向 Windows &amp; macOS 的轻量级 AI 桌面副驾驶：22 款 AI 工具一键装机/升级/满血调优 · 96 篇离线指南 · 本地防伪 AI 战报工坊 · 1 秒快照回滚
+      🇨🇳 面向 Windows &amp; macOS 的轻量级 AI 桌面副驾驶：支持 22 款 AI 工具的配置、升级与调优（Windows 自动安装 13 款，macOS 6 款） · 96 篇离线指南 · 本地防伪 AI 战报工坊 · 1 秒快照回滚
       <br />
-      🇷🇺 Лёгкий open-source ИИ-помощник на Rust для Windows и macOS: установка, ремонт и настройка 22 ИИ-инструментов в 1 клик · 96 офлайн-гайдов · локальные ИИ-отчёты · откат за 1 сек
+      🇷🇺 Лёгкий ИИ-помощник на Rust для Windows и macOS: ремонт и настройка 22 ИИ-инструментов, установка в 1 клик (13 на Windows, 6 на macOS) · 96 офлайн-гайдов · локальные ИИ-отчёты · откат за 1 сек
     </sub>
   </p>
 
@@ -38,7 +38,7 @@
 
 ## ⚡ 30-Second Quick Install (Free Local Core · SHA-256 Verified)
 
-> **Free Local Core (`$0`)**: Install & manage all 22 AI apps, use your official subscriptions or own API keys (BYOK), read all 96 offline guides, and preview your local AI Usage Report. Free 1-click sign-in (Google or Email code) unlocks **$5/day free built-in AI assistant quota for 7 days**, 1-click installs/optimizer, and unlimited HD PNG/PDF report exports.
+> **Free Local Core (`$0`)**: Set up and manage 22 AI apps (AgentDo installs 13 on Windows and 6 on macOS by itself and links to the official site for the rest), use your official subscriptions or own API keys (BYOK), read all 96 offline guides, and preview your local AI Usage Report. Free 1-click sign-in (Google or Email code) unlocks **$5/day free built-in AI assistant quota for 7 days**, 1-click installs/optimizer, and unlimited HD PNG/PDF report exports.
 
 <table>
 <tr>
@@ -112,7 +112,7 @@ Not only for software engineers — built for **students** (100-page PDF & thesi
 ---
 
 ### 5. Free with Official Subscriptions / BYOK + Optional Universal Quota
-Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys at `$0`. If you prefer one daily-reset universal balance across all 22 tools without juggling 4 separate subscriptions, optional paid plans (`api.ad9.io`) auto-bind every installed tool in 3 seconds.
+Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys at `$0`. If you prefer one daily-reset universal balance across all 22 tools without juggling 4 separate subscriptions, optional paid plans (`api.ad9.io`) connect your installed tools with one click.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/shots/paid-key-en-dark.png" />
@@ -121,12 +121,16 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys at 
 
 ---
 
+## 🆕 What's New in `v0.14.15`
+
+- **Small things that get in the way less**: a button syncs your own key to all installed apps again, a saved key that can no longer be read is asked for instead of shown as active, the first notice is shorter, and commands in the side panel tables are easier to read. Known issues are listed in the [v0.14.15 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.15).
+
+<details>
+<summary><strong>Previous Releases: v0.14.14, v0.14.13, v0.14.12, v0.14.11, v0.14.10, v0.14.9, v0.14.8, v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
+
 ## 🆕 What's New in `v0.14.14`
 
 - **The assistant does more, and asks first**: it can now also update supported tools installed with winget or Homebrew and install more of them, always showing the full command before you agree. It asks before it sees the file names in a personal or cloud folder, and reading a file is still a separate question. A setup that did not finish is no longer reported as synced. Known issues are listed in the [v0.14.14 release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.14).
-
-<details>
-<summary><strong>Previous Releases: v0.14.13, v0.14.12, v0.14.11, v0.14.10, v0.14.9, v0.14.8, v0.14.7, v0.14.6, v0.14.5, v0.14.4, v0.14.3, v0.14.2, v0.14.1, v0.14.0, v0.13.4, v0.13.3, v0.13.2, v0.13.1, v0.13.0, v0.12.0, v0.11.0 &amp; v0.10.0 Highlights</strong></summary>
 
 ## 🆕 What's New in `v0.14.13`
 
@@ -252,12 +256,6 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys at 
 - **Built-In Desktop "Check for Updates" (`Settings → About` & Sidebar)**: Check for new SHA-256 verified macOS Universal2 & Windows x64 releases in 1 click without leaving AgentDo.
 - **Streamlined Mobile QR Checkout**: Desktop QR checkout now prioritizes seamless 1-tap mobile payment channels (Alipay / Card / Crypto) while PC Web Checkout keeps full WeChat Pay + Alipay + Card support.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/shots/v011-about-updates-en-dark.png" />
-  <img src="docs/shots/v011-about-updates-en.png" alt="AgentDo v0.11.0 Built-In Check for Updates & Open-Source Code Signing" width="100%" />
-</picture>
-
-
 ## 🆕 What's New in `v0.10.0`
 
 - **Account-Verified Free AI Quota & Clean Guest Preview**: Browse all 96 offline guides, inspect local PC health, and preview your local AI Usage Report with zero login; 1-click free sign-in (Email verification code or Google OAuth) unlocks your daily free built-in AI assistant quota, 1-click installs, optimizer, and HD PNG/PDF poster export.
@@ -270,6 +268,8 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys at 
 ---
 
 ## 🧰 22 Supported AI Apps & Agents
+
+Installed by AgentDo on Windows: `Claude Code`, `Claude Desktop`, `Codex CLI`, `Codex Desktop`, `VS Code + Claude`, `TRAE`, `Cline`, `Kilo Code`, `Zed AI`, `OpenCode`, `CodeWhale`, `OpenClaw`, `Cherry Studio`. On macOS: `Claude Code`, `Codex CLI`, `VS Code + Claude`, `Cline`, `Kilo Code`, `OpenClaw`. For the others, AgentDo opens the official download page; it finds and configures them once they are installed.
 
 | Category | Supported Tools |
 | --- | --- |
@@ -284,7 +284,7 @@ Keep your existing Anthropic, OpenAI, Google, DeepSeek, or local Ollama keys at 
 - **OS Credential Vault**: Local secrets are stored in **macOS Keychain** (`io.ad9.AgentDo`) or **Windows DPAPI** (`CurrentUser`), scrubbed from plaintext disk state, and zeroized in memory (`zeroize`).
 - **Sealed Envelope v2 Control Plane**: End-to-end `X25519 + HKDF-SHA256 + ChaCha20-Poly1305 + Ed25519` authenticated encryption with replay-nonce protection and anti-downgrade verification.
 - **100% Local Config & Report Processing**: Usage reports and config snapshots stay strictly on your machine (`127.0.0.1` loopback with per-launch random token).
-- **Reproducible Signed Releases**: Every release publishes canonical installers, `SHA256SUMS.txt`, and offline Ed25519-signed `manifest.signed.json`. See [`SECURITY.md`](SECURITY.md) & [`SIGNING_POLICY.md`](SIGNING_POLICY.md).
+- **Checked Releases and Recipes**: Every release comes with `SHA256SUMS.txt` for the installers. The setup recipes inside the app are signed offline with Ed25519 and verified before they run. See [`SECURITY.md`](SECURITY.md) & [`SIGNING_POLICY.md`](SIGNING_POLICY.md).
 
 ---
 
