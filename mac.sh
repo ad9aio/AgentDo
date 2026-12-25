@@ -9,10 +9,31 @@ BASE_URL="${AD9_BASE_URL:-https://ad9.ai}"
 BASE_URL="${BASE_URL%/}"
 
 TMP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/ad9-mac-install.XXXXXX")"
+NEW_DIR=""
+CLOSED=""
 cleanup() {
   rm -rf "$TMP_DIR"
+  [ -n "$NEW_DIR" ] || return 0
+  # Stopped between the two moves below: the app that was installed goes back to its place.
+  if [ -d "$NEW_DIR/old/AgentDo.app" ] && [ ! -e "$TARGET_APP" ]; then
+    if ! mv "$NEW_DIR/old/AgentDo.app" "$TARGET_APP"; then
+      echo "[AgentDo] Your AgentDo is now in $NEW_DIR/old/AgentDo.app. Move it back to $TARGET_DIR." >&2
+      return 0
+    fi
+  fi
+  rm -rf "$NEW_DIR"
+  # It was asked to close and can still be about to.
+  ENDING=0
+  while [ -n "$CLOSED" ] && [ "$ENDING" -lt 6 ] && pgrep -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1; do
+    sleep 0.5
+    ENDING=$((ENDING + 1))
+  done
+  if [ -n "$CLOSED" ] && [ -d "$TARGET_APP" ] && ! pgrep -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1; then
+    echo "[AgentDo] AgentDo was closed. Open it again from $TARGET_DIR." >&2
+  fi
 }
-trap cleanup EXIT INT TERM
+trap cleanup EXIT
+trap 'exit 1' HUP INT TERM
 
 MANIFEST_PATH="$TMP_DIR/manifest-mac.json"
 ARCHIVE_PATH="$TMP_DIR/AgentDo-macOS-universal.tar.gz"
@@ -88,6 +109,24 @@ fi
 
 TARGET_APP="$TARGET_DIR/AgentDo.app"
 echo "[AgentDo] Installing to $TARGET_APP ..."
+# The new app is made complete beside the installed one, which stays as it is until then: whatever
+# fails (a full disk, a closed window), there is an AgentDo.app that works.
+NEW_DIR="$(mktemp -d "$TARGET_DIR/.AgentDo-install.XXXXXX")"
+NEW_APP="$NEW_DIR/AgentDo.app"
+mkdir "$NEW_DIR/old"
+cp -R "$SOURCE_APP" "$NEW_APP"
+chmod 0755 "$NEW_APP/Contents/MacOS/AgentDo"
+
+if command -v xattr >/dev/null 2>&1; then
+  xattr -dr com.apple.quarantine "$NEW_APP" >/dev/null 2>&1 || true
+fi
+
+if command -v codesign >/dev/null 2>&1; then
+  if ! codesign --verify --deep --strict "$NEW_APP" >/dev/null 2>&1; then
+    codesign --force --deep --sign - "$NEW_APP" >/dev/null 2>&1 || true
+  fi
+fi
+
 # Stop a running AgentDo (window and daemon) and wait for it to exit before replacing the
 # bundle: on TERM the daemon shuts down gracefully, which can take a moment, and `open` below
 # would bring back the still-running old instance instead of starting the new version.
@@ -97,6 +136,7 @@ APP_PROC_NAME="AgentDo"
 MY_UID="$(id -u)"
 if pgrep -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1; then
   echo "[AgentDo] Stopping the running AgentDo ..."
+  CLOSED=1
   pkill -TERM -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1 || true
   WAITED=0
   while pgrep -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1 && [ "$WAITED" -lt 20 ]; do
@@ -112,19 +152,15 @@ if pgrep -U "$MY_UID" -x "$APP_PROC_NAME" >/dev/null 2>&1; then
     exit 1
   fi
 fi
-rm -rf "$TARGET_APP"
-cp -R "$SOURCE_APP" "$TARGET_APP"
-chmod 0755 "$TARGET_APP/Contents/MacOS/AgentDo"
-
-if command -v xattr >/dev/null 2>&1; then
-  xattr -dr com.apple.quarantine "$TARGET_APP" >/dev/null 2>&1 || true
+if [ -e "$TARGET_APP" ] && ! mv "$TARGET_APP" "$NEW_DIR/old/AgentDo.app"; then
+  echo "[AgentDo] Error: $TARGET_APP could not be replaced. It is still the version from before." >&2
+  exit 1
 fi
-
-if command -v codesign >/dev/null 2>&1; then
-  if ! codesign --verify --deep --strict "$TARGET_APP" >/dev/null 2>&1; then
-    codesign --force --deep --sign - "$TARGET_APP" >/dev/null 2>&1 || true
-  fi
+if ! mv "$NEW_APP" "$TARGET_APP"; then
+  echo "[AgentDo] Error: the new version could not be put into $TARGET_DIR. Run this command again." >&2
+  exit 1
 fi
+CLOSED=""
 
 if [ "${AD9_INSTALL_LAUNCHAGENT:-0}" = "1" ]; then
   LAUNCH_AGENTS_DIR="$HOME/Library/LaunchAgents"
