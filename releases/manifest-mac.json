@@ -1,27 +1,27 @@
 {
   "product": "AgentDo",
-  "version": "0.14.20",
+  "version": "0.14.21",
   "platform": "macos-universal",
   "architectures": [
     "arm64",
     "x86_64"
   ],
   "status": "live",
-  "filename": "AgentDo-0.14.20-macos-universal.dmg",
-  "tarball_filename": "AgentDo-0.14.20-macos-universal.tar.gz",
-  "size_bytes": 14047671,
-  "tarball_size_bytes": 13775380,
-  "download_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.20/AgentDo-0.14.20-macos-universal.dmg",
-  "tarball_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.20/AgentDo-0.14.20-macos-universal.tar.gz",
+  "filename": "AgentDo-0.14.21-macos-universal.dmg",
+  "tarball_filename": "AgentDo-0.14.21-macos-universal.tar.gz",
+  "size_bytes": 14076092,
+  "tarball_size_bytes": 13801379,
+  "download_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.21/AgentDo-0.14.21-macos-universal.dmg",
+  "tarball_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.21/AgentDo-0.14.21-macos-universal.tar.gz",
   "cdn_redirect_url": "https://dl.ad9.io/macos/AgentDo-macOS-universal.dmg",
-  "github_release_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.20/AgentDo-0.14.20-macos-universal.dmg",
+  "github_release_url": "https://github.com/ad9aio/AgentDo/releases/download/v0.14.21/AgentDo-0.14.21-macos-universal.dmg",
   "github_url": "https://github.com/ad9aio/AgentDo",
   "cli_install": "curl -fsSL https://ad9.io/mac | sh",
-  "sha256": "1bd50656597e839ec9ff82a54e35a7ec408e531f5b0f34b7f1b1cd7c8dffbf11",
-  "tarball_sha256": "1b24ca2e33f4fc95dd3bf2d1f640fb7fe1cbab343624f3684dcf2a845d3cec34",
+  "sha256": "efdddd9e82983e16228767a5091e627c996f638441754decdfd8889b04c252ba",
+  "tarball_sha256": "5a879c37a442c9994c3a93da7b6dd7a47a8d70bd0b65cb0a6c1a0cf6db47dd1f",
   "update": {
     "key_id": "ad9-manifest-prod-2026-v1",
-    "payload_b64": "eyJmaWxlbmFtZSI6IkFnZW50RG8tMC4xNC4yMC1tYWNvcy11bml2ZXJzYWwudGFyLmd6Iiwibm90ZXMiOnsiZW4iOlsiQ2xhdWRlIERlc2t0b3AgYW5kIENvZGV4IERlc2t0b3AgaW5zdGFsbCBmcm9tIHRoZSBtYWtlcidzIHBhY2thZ2UsIHdpdGggdmlzaWJsZSBwcm9ncmVzcy4iLCJUb29scyBzaG93biBhcyBjb25uZWN0ZWQgcmVhbGx5IGFyZSwgYW5kIHlvdXIgb3duIGtleXMgYW5kIGNoYW5nZXMgYXJlIGtlcHQuIl0sImphIjpbIkNsYXVkZSDjgaggQ29kZXgg44Gu44OH44K544Kv44OI44OD44OX54mI44KS5YWs5byP44OR44OD44Kx44O844K444GL44KJ5YWl44KM44CB6YCy44G_5YW35ZCI44KC6KaL44GI44G-44GZ44CCIiwi5o6l57aa5riI44G_44Go6KGo56S644GV44KM44Gf44OE44O844Or44GM5a6f6Zqb44Gr5L2_44GI44CB6Ieq5YiG44Gu44Kt44O844KE5aSJ5pu044KC5q6L44KK44G-44GZ44CCIl0sImtvIjpbIkNsYXVkZeyZgCBDb2RleCDrjbDsiqTtgazthrEg7JWx7J2EIOqzteyLnSDtjKjtgqTsp4DroZwg7ISk7LmY7ZWY6rOgIOynhO2WiSDsg4Htmanrj4Qg67O8IOyImCDsnojslrTsmpQuIiwi7Jew6rKw65Co7Jy866GcIO2RnOyLnOuQnCDrj4TqtazqsIAg7Iuk7KCc66GcIOyekeuPme2VmOqzoCwg7KeB7KCRIOuEo-ydgCDtgqTsmYAg67CU6r68IOyEpOygleuPhCDrgqjslYTsmpQuIl0sInJ1IjpbIkNsYXVkZSBEZXNrdG9wINC4IENvZGV4IERlc2t0b3Ag0YHRgtCw0LLRj9GC0YHRjyDQuNC3INC-0YTQuNGG0LjQsNC70YzQvdC-0LPQviDQv9Cw0LrQtdGC0LAsINC4INCy0LjQtNC10L0g0YXQvtC0INC30LDQs9GA0YPQt9C60LguIiwi0J_QvtC00LrQu9GO0YfRkdC90L3Ri9C1INC40L3RgdGC0YDRg9C80LXQvdGC0Ysg0LTQtdC50YHRgtCy0LjRgtC10LvRjNC90L4g0YDQsNCx0L7RgtCw0Y7Rgiwg0LAg0LLQsNGI0Lgg0LrQu9GO0YfQuCDQuCDQv9GA0LDQstC60Lgg0YHQvtGF0YDQsNC90Y_RjtGC0YHRjy4iXSwiemgiOlsiQ2xhdWRlIOWSjCBDb2RleCDmoYzpnaLniYjnm7TmjqXnlKjlrpjmlrnlronoo4XljIXlronoo4XvvIzov5vluqbnnIvlvpfop4HjgIIiLCLmmL7npLrlt7LmjqXlpb3nmoTlt6XlhbfnnJ_nmoTog73nlKjvvIzkvaDoh6rlt7HnmoTlr4bpkqXlkozmlLnliqjpg73kvJrkv53nlZnjgIIiXSwiemgtVFciOlsiQ2xhdWRlIOWSjCBDb2RleCDmoYzpnaLniYjnm7TmjqXnlKjlrpjmlrnlronoo53mqpTlronoo53vvIzpgLLluqbnnIvlvpfopovjgIIiLCLpoa_npLrlt7LmjqXlpb3nmoTlt6XlhbfnnJ_nmoTog73nlKjvvIzkvaDoh6rlt7HnmoTph5HpkbDlkozmlLnli5Xpg73mnIPkv53nlZnjgIIiXX0sInBsYXRmb3JtIjoibWFjb3MtdW5pdmVyc2FsIiwicHJvZHVjdCI6IkFnZW50RG8iLCJwdXJwb3NlIjoiYWdlbnRkby1hcHAtdXBkYXRlLXYxIiwic2hhMjU2IjoiMWIyNGNhMmUzM2Y0ZmM5NWRkM2JmMmQxZjY0MGZiN2ZlMWNiYWIzNDM2MjRmMzY4NGRjZjJhODQ1ZDNjZWMzNCIsInNpemVfYnl0ZXMiOjEzNzc1MzgwLCJ2ZXJzaW9uIjoiMC4xNC4yMCJ9",
-    "sig_hex": "43580910b2984bf2b565152131726123a8e0dfeb99458fec7c4d65c8e0d5432db300ec149a602b08d3dff8c9dd029dd59ffd1973ec990925400c3ecce508d002"
+    "payload_b64": "eyJmaWxlbmFtZSI6IkFnZW50RG8tMC4xNC4yMS1tYWNvcy11bml2ZXJzYWwudGFyLmd6Iiwibm90ZXMiOnsiZW4iOlsiRGVlcFNlZWsgVjQgRmxhc2ggaXMgZ29uZTogbmV3IHNldHVwcyB1c2UgRGVlcFNlZWsgVjQuMSBGbGFzaC4iLCJNYWM6IHRoZSBOb2RlLmpzIGRvd25sb2FkIG5vIGxvbmdlciBzdG9wcyBhZnRlciA1IG1pbnV0ZXMuIl0sImphIjpbIkRlZXBTZWVrIFY0IEZsYXNoIOOBruaPkOS-m-OBjOe1guOCj-OBo-OBn-OBn-OCgeOAgeaXouWumuOCkiBEZWVwU2VlayBWNC4xIEZsYXNoIOOBq-WkieabtOOBl-OBvuOBl-OBn-OAgiIsIk1hYyDjgafjga4gTm9kZS5qcyDjga7jg4Djgqbjg7Pjg63jg7zjg4njgYwgNSDliIbjgafmraLjgb7jgonjgarjgY_jgarjgorjgb7jgZfjgZ_jgIIiXSwia28iOlsiRGVlcFNlZWsgVjQgRmxhc2gg7KCc6rO17J20IOuBneuCmCDquLDrs7gg66qo64247J2EIERlZXBTZWVrIFY0LjEgRmxhc2jroZwg67CU6r-o7Ja07JqULiIsIk1hY-yXkOyEnCBOb2RlLmpzIOuLpOyatOuhnOuTnOqwgCA167aEIOunjOyXkCDrqYjstpTsp4Ag7JWK7JWE7JqULiJdLCJydSI6WyJEZWVwU2VlayBWNCBGbGFzaCDQsdC-0LvRjNGI0LUg0L3QtdC00L7RgdGC0YPQv9C90LA6INC_0L4g0YPQvNC-0LvRh9Cw0L3QuNGOINC40YHQv9C-0LvRjNC30YPQtdGC0YHRjyBEZWVwU2VlayBWNC4xIEZsYXNoLiIsIk1hYzog0LfQsNCz0YDRg9C30LrQsCBOb2RlLmpzINCx0L7Qu9GM0YjQtSDQvdC1INC_0YDQtdGA0YvQstCw0LXRgtGB0Y8g0YfQtdGA0LXQtyA1INC80LjQvdGD0YIuIl0sInpoIjpbIkRlZXBTZWVrIFY0IEZsYXNoIOW3suS4i-aetu-8jOm7mOiupOaUueeUqCBEZWVwU2VlayBWNC4xIEZsYXNo44CCIiwiTWFjIOS4iuS4i-i9vSBOb2RlLmpzIOS4jeWGjea7oSA1IOWIhumSn-WwseS4reaWreOAgiJdLCJ6aC1UVyI6WyJEZWVwU2VlayBWNCBGbGFzaCDlt7LkuIvmnrbvvIzpoJDoqK3mlLnnlKggRGVlcFNlZWsgVjQuMSBGbGFzaOOAgiIsIk1hYyDkuIrkuIvovIkgTm9kZS5qcyDkuI3lho3mu78gNSDliIbpkJjlsLHkuK3mlrfjgIIiXX0sInBsYXRmb3JtIjoibWFjb3MtdW5pdmVyc2FsIiwicHJvZHVjdCI6IkFnZW50RG8iLCJwdXJwb3NlIjoiYWdlbnRkby1hcHAtdXBkYXRlLXYxIiwic2hhMjU2IjoiNWE4NzljMzdhNDQyYzk5OTRjM2E5M2RhN2I2ZGQ3YTQ3YThkNzBiZDBiNjVjYjBhNmMxYTBjZjZkYjQ3ZGQxZiIsInNpemVfYnl0ZXMiOjEzODAxMzc5LCJ2ZXJzaW9uIjoiMC4xNC4yMSJ9",
+    "sig_hex": "f796e23212eba403c8e336d6b604675670483e5e2fd4f0da4042fda69b1d683fb7bc83dd2572b4b15c8fad08bb6a690300edf1f0ccc262c3534c2ca3b567730a"
   }
 }

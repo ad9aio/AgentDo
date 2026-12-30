@@ -83,14 +83,13 @@ Claude Code、Codex 装不上、连不上？AgentDo 帮你搞定。点一下就�
 
 Claude Code или Codex не ставится? Нет связи? AgentDo поможет: установка в один клик, помощь, если нет связи, и копия настроек перед каждой правкой. Бесплатно, без входа, работает с вашим ключом API. Загрузка и гайды: [ad9.ai/ru](https://ad9.ai/ru/)
 
-## What’s new in 0.14.20
+## What’s new in 0.14.21
 
-- Windows: Claude Desktop and Codex Desktop are installed from the maker's own package, with visible progress. When that address cannot be reached, AgentDo tries the Microsoft Store within seconds and says what else works.
-- Claude Desktop, Cline and Kilo Code are now really connected. Zed and Cherry Studio show the one step that is left to you.
-- A key or provider that a tool already had is set aside when you connect it and put back by "Remove my key". Settings files that cannot be read are left alone, and Undo keeps what you changed since.
-- After an update the window is as you left it.
+- DeepSeek V4 Flash is no longer available: the Immersive Translate and SillyTavern long-story setups now use DeepSeek V4.1 Flash. If you turned one on before, undo it and apply it again.
+- macOS: the Node.js that command-line tools need is downloaded without a time limit, continues where it broke off, and comes from a second address when the first is slow.
+- The list of models in the built-in guides matches what is offered now.
 
-Known issues are listed in the [release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.20).
+Known issues are listed in the [release notes](https://github.com/ad9aio/AgentDo/releases/tag/v0.14.21).
 
 Earlier versions: [all releases](https://github.com/ad9aio/AgentDo/releases)
 
